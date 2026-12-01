@@ -1,0 +1,40 @@
+spring:
+  application:
+    name: NexusTech
+
+  # Docker Compose: đặt true nếu muốn Spring Boot tự chạy file compose.yaml (cần bật Docker Desktop)
+  # Đặt false nếu bạn dùng PostgreSQL/Redis cài local hoặc tự chạy `docker compose up -d`
+  docker:
+    compose:
+      enabled: false
+
+  # Cấu hình kết nối PostgreSQL (dùng khi docker.compose.enabled = false)
+  datasource:
+    url: jdbc:postgresql://localhost:5432/my_database
+    username: my_user
+    password: my_secret_password
+
+  # JPA & Flyway
+  jpa:
+    hibernate:
+      ddl-auto: validate # Chỉ kiểm tra Entity có khớp với DB không, nhường quyền tạo/sửa bảng cho Flyway
+  flyway:
+    enabled: true
+    baseline-on-migrate: true # Dùng nếu áp dụng Flyway vào một Database đã có sẵn bảng từ trước
+
+  # Cache & Redis
+  data:
+    redis:
+      host: localhost
+      port: 6379
+  cache:
+    type: redis
+    redis:
+      time-to-live: 600000 # Thời gian sống mặc định của cache: 10 phút (tính bằng mili-giây)
+
+# Bật các dòng dưới khi deploy production để tắt Swagger UI
+# springdoc:
+#   api-docs:
+#     enabled: false
+#   swagger-ui:
+#     enabled: false
