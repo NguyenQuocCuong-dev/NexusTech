@@ -10,7 +10,7 @@ spring:
 
   # Cấu hình kết nối PostgreSQL (dùng khi docker.compose.enabled = false)
   datasource:
-    url: jdbc:postgresql://localhost:5432/my_database
+    url: jdbc:postgresql://localhost:5433/my_database
     username: my_user
     password: my_secret_password
 
@@ -31,6 +31,7 @@ spring:
     type: redis
     redis:
       time-to-live: 600000 # Thời gian sống mặc định của cache: 10 phút (tính bằng mili-giây)
+
 
 # Bật các dòng dưới khi deploy production để tắt Swagger UI
 # springdoc:

@@ -1,14 +1,50 @@
 services:
   postgres:
-    image: 'postgres:16-alpine'
+    image: "postgres:16-alpine"
     environment:
-      - 'POSTGRES_DB=my_database'
-      - 'POSTGRES_USER=my_user'
-      - 'POSTGRES_PASSWORD=my_secret_password'
+      - "POSTGRES_DB=my_database"
+      - "POSTGRES_USER=my_user"
+      - "POSTGRES_PASSWORD=my_secret_password"
     ports:
-      - '5432:5432'
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U my_user -d my_database"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
 
   redis:
-    image: 'redis:7-alpine'
+    image: "redis:7-alpine"
     ports:
-      - '6379:6379'
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  app:
+    image: nexustech:1.0
+    # image: nguyenquoccuongdev/nexustech:1.0
+    build:
+      context: .
+      dockerfile: dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    environment:
+      - "SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/my_database"
+      - "SPRING_DATASOURCE_USERNAME=my_user"
+      - "SPRING_DATASOURCE_PASSWORD=my_secret_password"
+      - "SPRING_DATA_REDIS_HOST=redis"
+      - "SPRING_DATA_REDIS_PORT=6379"
+      - "SPRING_DOCKER_COMPOSE_ENABLED=false"
+
+volumes:
+  postgres_data:
