@@ -1,0 +1,22 @@
+spring:
+  docker:
+    compose:
+      enabled: false
+
+  datasource:
+    url: ${TEST_DB_URL:jdbc:postgresql://localhost:5433/my_database}
+    username: ${TEST_DB_USERNAME:my_user}
+    password: ${TEST_DB_PASSWORD:my_secret_password}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+    baseline-on-migrate: true
+    locations: classpath:db/migration
+
+  # Tat Redis cache trong flow test de test API doc lap, khong phu thuoc Redis
+  cache:
+    type: none

@@ -21,6 +21,7 @@ spring:
   flyway:
     enabled: true
     baseline-on-migrate: true # Dùng nếu áp dụng Flyway vào một Database đã có sẵn bảng từ trước
+    locations: classpath:db/migration,classpath:db/seed
 
   # Cache & Redis
   data:
