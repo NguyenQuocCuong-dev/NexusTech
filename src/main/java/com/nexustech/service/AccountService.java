@@ -1,5 +1,6 @@
 package com.nexustech.service;
 
+import java.time.LocalDateTime;
 import java.util.List;
 
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -74,6 +75,7 @@ public class AccountService {
             throw new ResourceAlreadyExistsException("Phone number is already in use!");
         }
 
+        savedAccount.setUpdatedAt(LocalDateTime.now());
         accountMapper.updateAccount(savedAccount, account);
         Account updatedAccount = accountRepository.save(savedAccount);
 
@@ -88,5 +90,25 @@ public class AccountService {
         savedAccount.setStatus(AccountStatusEnum.DELETED);
 
         accountRepository.save(savedAccount);
+    }
+
+    // chỉ phục vụ cho việc tạo ở backend - không trả dữ liệu cho frontend
+    @Transactional(readOnly = true)
+    public Account getAccount(Long id) {
+        return accountRepository.findById(id).orElseThrow(() -> new ResourceNotFoundException("Account isn't exist!"));
+    }
+
+    @Transactional
+    public Account createAccount(RequestCreateNewAccountDTO request) {
+        if (accountRepository.existsByEmail(request.email())) {
+            throw new ResourceAlreadyExistsException("Email is already in use!");
+        }
+        if (request.phone() != null && !request.phone().isBlank() && accountRepository.existsByPhone(request.phone())) {
+            throw new ResourceAlreadyExistsException("Phone number is already in use!");
+        }
+
+        Account newAccount = accountMapper.toAccount(request);
+        newAccount.setPasswordHash(passwordEncoder.encode(request.password()));
+        return accountRepository.save(newAccount);
     }
 }

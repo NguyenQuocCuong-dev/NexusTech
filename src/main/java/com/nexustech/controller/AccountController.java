@@ -29,7 +29,7 @@ public class AccountController {
 
     private final AccountService accountService;
 
-    @PostMapping
+    @PostMapping("/create")
     public ResponseEntity<ResponseCreateNewAccountDTO> createNewAccount(
             @Valid @RequestBody RequestCreateNewAccountDTO request) {
         return ResponseEntity.status(HttpStatus.CREATED)
