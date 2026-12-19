@@ -1,0 +1,514 @@
+<main class="w-100 bg-surface nx-main-offset-compact"><div class="d-flex flex-column w-100">
+<!-- Progress Stepper / Checkout Process Bar -->
+<section class="w-100 container-xl mx-auto px-3 px-md-4 pt-3 mb-3"><div class="bg-surface-lowest rounded-4 border border-outline-variant shadow-sm py-3 px-3 px-md-4"><div class="position-relative d-flex align-items-center justify-content-between"><div class="position-absolute nx-h-line bg-surface-container d-none d-md-block" style="left: 2rem; right: 2rem;"><div class="h-100 bg-primary nx-transition" style="width: 35%;"></div></div><div class="flex-grow-1 d-flex align-items-center justify-content-between position-relative z-1"><a class="d-flex align-items-center gap-3 bg-surface-lowest pe-3 group" data-path="gio-hang" href="#"><div class="nx-box-10 rounded-pill bg-primary-soft text-primary d-flex align-items-center justify-content-center flex-shrink-0 border border-primary-soft nx-transition"><span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: &quot;FILL&quot; 1;">check</span></div><div class="nx-min-w-0 d-none d-sm-block text-start"><span class="nx-label-sm text-primary text-uppercase fw-bold d-block">BƯỚC 01</span><span class="nx-font-display nx-title-md text-on-surface fw-bold text-truncate d-block nx-transition">Giỏ hàng thiết bị</span></div></a><div class="d-flex align-items-center gap-3 bg-surface-lowest px-2 px-md-3"><div class="nx-box-10 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center fw-bold small flex-shrink-0 shadow"><span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: &quot;FILL&quot; 1;">location_on</span></div><div class="nx-min-w-0 d-none d-sm-block text-start"><div class="d-flex align-items-center gap-1"><span class="nx-label-sm text-primary text-uppercase fw-bold">BƯỚC 02</span><span class="rounded-pill bg-secondary-container d-inline-block" style="width: 8px; height: 8px;"></span></div><span class="nx-font-display nx-title-md text-primary fw-bold text-truncate d-block">Địa chỉ &amp; Giao nhận</span></div></div><a class="d-flex align-items-center gap-3 bg-surface-lowest px-2 px-md-3 opacity-75 nx-transition group" data-path="thanh-toan-bao-mat" href="#"><div class="nx-box-10 rounded-pill bg-surface-high text-outline d-flex align-items-center justify-content-center fw-bold small flex-shrink-0 border border-outline-variant">03</div><div class="nx-min-w-0 d-none d-sm-block text-start"><span class="nx-label-sm text-outline text-uppercase d-block fw-medium">BƯỚC 03</span><span class="nx-font-display nx-title-md text-on-surface-variant fw-semibold text-truncate d-block nx-transition">Thanh toán bảo mật</span></div></a><div class="d-flex align-items-center gap-3 bg-surface-lowest ps-3 opacity-50"><div class="nx-box-10 rounded-pill bg-surface-container text-outline d-flex align-items-center justify-content-center fw-bold small flex-shrink-0 border border-outline-variant">04</div><div class="nx-min-w-0 d-none d-sm-block text-start"><span class="nx-label-sm text-outline text-uppercase d-block fw-medium">BƯỚC 04</span><span class="nx-font-display nx-title-md text-on-surface-variant fw-semibold text-truncate d-block">Xác nhận hoàn tất</span></div></div></div></div></div></section>
+<!-- Main Content Layout (65% / 35%) -->
+<div class="container-xl mx-auto px-3 px-md-4 w-100 pb-5 pt-2">
+<div class="d-grid nx-cols-1 nx-cols-lg-12 gap-4 align-items-start">
+<!-- LEFT COLUMN: Forms, Saved Addresses, Geolocation (12 -> 8 cols: 66.6%) -->
+<div class="nx-span-lg-8 nx-space-y-4">
+<!-- Delivery Mode Selector (Fulfillment Tabs) -->
+<div class="bg-surface-lowest p-3 p-md-4 rounded-4 shadow-sm">
+<div class="d-flex align-items-center justify-content-between mb-3">
+<h2 class="nx-font-display nx-headline-sm text-on-surface fw-bold d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-primary nx-icon-24">local_shipping</span>
+              Hình thức nhận hàng công nghệ
+            </h2>
+<span class="bg-surface-high text-primary nx-label-md px-3 py-1 rounded-pill fw-semibold">
+              Bảo hiểm 100% phần cứng
+            </span>
+</div>
+<div class="d-grid nx-cols-1 nx-cols-sm-2 gap-3" id="fulfillmentTabs">
+<!-- Option 1: Home Delivery (Active) -->
+<button class="nx-option-card active position-relative text-start p-3 rounded-4 bg-surface-lowest shadow-sm d-flex flex-column justify-content-between group nx-cursor-pointer" data-fulfillment="home" type="button">
+<div class="d-flex align-items-start justify-content-between w-100 mb-3">
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-10 rounded-3 bg-primary-soft text-primary d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-24">local_shipping</span>
+</div>
+<div>
+<h3 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0">Giao hàng tận nơi</h3>
+<p class="nx-body-sm text-outline mb-0">Tận nhà hoặc địa chỉ cơ quan</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary nx-icon-22 fulfillment-radio" style="font-variation-settings: &quot;FILL&quot; 1;">radio_button_checked</span>
+</div>
+<div class="d-flex align-items-center gap-2 mt-1 bg-surface-low px-2 py-1 rounded-3">
+<span class="material-symbols-outlined text-secondary nx-icon-16">bolt</span>
+<span class="nx-label-md text-primary fw-bold">Miễn phí giao hàng toàn quốc • Giao 2H</span>
+</div>
+</button>
+<!-- Option 2: Showroom Pickup -->
+<button class="nx-option-card position-relative text-start p-3 rounded-4 bg-surface-lowest shadow-sm d-flex flex-column justify-content-between group nx-cursor-pointer" data-fulfillment="showroom" type="button">
+<div class="d-flex align-items-start justify-content-between w-100 mb-3">
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-10 rounded-3 bg-surface-high text-outline d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-24">storefront</span>
+</div>
+<div>
+<h3 class="nx-font-display nx-title-md fw-bold text-on-surface mb-0">Nhận tại Showroom NEXUS</h3>
+<p class="nx-body-sm text-outline mb-0">Trải nghiệm &amp; nhận máy trực tiếp</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline nx-icon-22 fulfillment-radio">radio_button_unchecked</span>
+</div>
+<div class="d-flex align-items-center gap-2 mt-1 px-2 py-1 rounded-3 bg-surface-low">
+<span class="material-symbols-outlined text-outline nx-icon-16">pin_drop</span>
+<span class="nx-label-md text-on-surface-variant fw-medium">85 Showroom toàn quốc • Giữ máy 48h</span>
+</div>
+</button>
+</div>
+</div>
+<!-- Saved Addresses Section -->
+<div class="bg-surface-lowest p-3 p-md-4 rounded-4 shadow-sm">
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
+<div>
+<h2 class="nx-font-display nx-headline-sm text-on-surface fw-bold d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-primary nx-icon-24">import_contacts</span>
+                Sổ địa chỉ giao hàng đã lưu
+              </h2>
+<p class="nx-body-sm text-outline mt-1">Chọn từ sổ tay địa chỉ để hoàn tất nhanh chóng</p>
+</div>
+<button class="px-3 py-2 rounded-4 bg-surface-low nx-hover-bg-high text-primary nx-label-md fw-bold d-flex align-items-center gap-1 nx-transition" onclick="document.getElementById('newAddressForm').scrollIntoView({behavior: 'smooth'})" type="button">
+<span class="material-symbols-outlined nx-icon-18">add_location_alt</span>
+              Thêm địa chỉ mới
+            </button>
+</div>
+<div class="d-grid nx-cols-1 nx-cols-md-2 gap-3" id="savedAddressesGrid">
+<!-- Card 1: Default / Home (Selected) -->
+<div class="nx-option-card active saved-addr-card position-relative p-3 rounded-4 bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-cursor-pointer" data-name="Nguyễn Hoàng Nam" data-phone="0918 369 888" data-street="Căn hộ 18.04, Tháp Aqua 2, Vinhomes Golden River, Số 2 Tôn Đức Thắng">
+<div>
+<div class="d-flex align-items-center justify-content-between mb-2">
+<div class="d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-primary nx-icon-20 addr-check" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span class="nx-font-display nx-title-md fw-bold text-on-surface">Nguyễn Hoàng Nam</span>
+<span class="bg-primary-soft text-primary nx-label-sm px-2 py-1 rounded-pill fw-bold">Mặc định</span>
+</div>
+<span class="bg-surface-high text-on-surface-variant nx-label-sm px-2 py-1 rounded-2">Nhà riêng</span>
+</div>
+<p class="nx-body-md text-on-surface-variant fw-medium d-flex align-items-center gap-1 mb-2">
+<span class="material-symbols-outlined nx-icon-16 text-outline">phone_in_talk</span>
+                  0918 369 888
+                </p>
+<p class="nx-body-sm text-on-surface lh-base mb-3">
+                  Căn hộ 18.04, Tháp Aqua 2, Vinhomes Golden River, Số 2 Tôn Đức Thắng, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh
+                </p>
+</div>
+<div class="d-flex align-items-center justify-content-between pt-2 border-top border-surface">
+<span class="nx-label-sm text-primary fw-bold d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">verified</span> Địa chỉ ưu tiên
+                </span>
+<div class="d-flex align-items-center gap-2">
+<button class="text-outline nx-hover-primary nx-label-md fw-medium nx-transition" onclick="document.getElementById('newAddressForm').scrollIntoView({behavior: 'smooth'})" type="button">Chỉnh sửa</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Office Address -->
+<div class="nx-option-card saved-addr-card position-relative p-3 rounded-4 bg-surface-lowest shadow-sm d-flex flex-column justify-content-between nx-cursor-pointer" data-name="Nguyễn Hoàng Nam" data-phone="0918 369 888" data-street="Tầng 12, Tòa nhà Bitexco Financial Tower, Số 2 Hải Triều">
+<div>
+<div class="d-flex align-items-center justify-content-between mb-2">
+<div class="d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-outline nx-icon-20 addr-check">radio_button_unchecked</span>
+<span class="nx-font-display nx-title-md fw-bold text-on-surface">Nguyễn Hoàng Nam</span>
+</div>
+<span class="bg-surface-highest text-on-surface-variant nx-label-sm px-2 py-1 rounded-2">Văn phòng</span>
+</div>
+<p class="nx-body-md text-on-surface-variant fw-medium d-flex align-items-center gap-1 mb-2">
+<span class="material-symbols-outlined nx-icon-16 text-outline">call</span>
+                  0918 369 888
+                </p>
+<p class="nx-body-sm text-on-surface-variant lh-base mb-3">
+                  Tầng 12, Tòa nhà Bitexco Financial Tower, Số 2 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh
+                </p>
+</div>
+<div class="d-flex align-items-center justify-content-between pt-2 border-top border-surface">
+<button class="select-addr-btn px-3 py-1 rounded-3 bg-primary-soft text-primary nx-label-md fw-bold nx-transition" type="button">
+                  Giao đến địa chỉ này
+                </button>
+<button class="text-outline nx-hover-primary nx-label-md fw-medium nx-transition" onclick="document.getElementById('newAddressForm').scrollIntoView({behavior: 'smooth'})" type="button">
+                  Chỉnh sửa
+                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Full Delivery Address Form -->
+<div class="bg-surface-lowest p-3 p-md-4 rounded-4 shadow-sm" id="newAddressForm">
+<div class="d-flex align-items-center justify-content-between mb-3">
+<div>
+<h2 class="nx-font-display nx-headline-sm text-on-surface fw-bold d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-primary nx-icon-24">badge</span>
+                Thông tin chi tiết người nhận
+              </h2>
+<p class="nx-body-sm text-outline mt-1">Xác nhận chuẩn xác thông tin để nhân viên bàn giao thiết bị an toàn</p>
+</div>
+<span class="nx-label-sm text-outline text-uppercase fw-semibold">Thông tin bắt buộc (*)</span>
+</div>
+<form class="nx-space-y-3" onsubmit="event.preventDefault();">
+<!-- Row 1: Name & Phone -->
+<div class="d-grid nx-cols-1 nx-cols-md-2 gap-3">
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="shipFullName">
+                  Họ và tên người nhận <span class="text-error">*</span>
+</label>
+<div class="nx-input-box">
+<span class="material-symbols-outlined text-outline nx-icon-20 me-2 flex-shrink-0">person</span>
+<input class="nx-body-md fw-semibold" id="shipFullName" placeholder="Nhập đầy đủ họ và tên" type="text" value="">
+</div>
+</div>
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="shipPhone">
+                  Số điện thoại di động <span class="text-error">*</span>
+</label>
+<div class="nx-input-box">
+<span class="material-symbols-outlined text-outline nx-icon-20 me-2 flex-shrink-0">call</span>
+<input class="nx-body-md fw-semibold" id="shipPhone" placeholder="VD: 0918xxxxxx" type="tel" value="">
+<span class="bg-primary-soft text-primary nx-label-sm px-2 py-1 rounded-2 fw-bold flex-shrink-0 text-nowrap ms-2">Đã xác thực</span>
+</div>
+</div>
+</div>
+<!-- Row 2: City / District / Ward -->
+<div class="d-grid nx-cols-1 nx-cols-md-3 gap-3">
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="shipCity">
+                  Tỉnh / Thành phố <span class="text-error">*</span>
+</label>
+<div class="nx-input-box">
+<select class="nx-body-md fw-semibold nx-cursor-pointer" id="shipCity">
+<option selected="">TP. Hồ Chí Minh</option>
+<option>Hà Nội</option>
+<option>Đà Nẵng</option>
+<option>Cần Thơ</option>
+<option>Hải Phòng</option>
+</select>
+<span class="material-symbols-outlined text-outline pe-none nx-icon-20 position-absolute end-0 me-2">expand_more</span>
+</div>
+</div>
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="shipDistrict">
+                  Quận / Huyện <span class="text-error">*</span>
+</label>
+<div class="nx-input-box">
+<select class="nx-body-md fw-semibold nx-cursor-pointer" id="shipDistrict">
+<option selected="">Quận 1</option>
+<option>Quận 3</option>
+<option>Quận 7</option>
+<option>TP. Thủ Đức</option>
+<option>Quận Bình Thạnh</option>
+</select>
+<span class="material-symbols-outlined text-outline pe-none nx-icon-20 position-absolute end-0 me-2">expand_more</span>
+</div>
+</div>
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="shipWard">
+                  Phường / Xã <span class="text-error">*</span>
+</label>
+<div class="nx-input-box">
+<select class="nx-body-md fw-semibold nx-cursor-pointer" id="shipWard">
+<option selected="">Phường Bến Nghé</option>
+<option>Phường Bến Thành</option>
+<option>Phường Đa Kao</option>
+<option>Phường Tân Định</option>
+</select>
+<span class="material-symbols-outlined text-outline pe-none nx-icon-20 position-absolute end-0 me-2">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Row 3: Street Address -->
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="shipStreet">
+                Địa chỉ cụ thể (Số nhà, tên tòa nhà, tên đường) <span class="text-error">*</span>
+</label>
+<div class="nx-input-box">
+<span class="material-symbols-outlined text-outline nx-icon-20 me-2 flex-shrink-0">home_pin</span>
+<input class="nx-body-md fw-medium" id="shipStreet" placeholder="VD: Số nhà, tên đường, tòa nhà..." type="text" value="">
+</div>
+</div>
+<!-- Row 4: Address Type Selection -->
+<div class="pt-1">
+<label class="d-block nx-label-md fw-bold text-on-surface mb-2">Loại địa chỉ</label>
+<div class="d-flex flex-wrap gap-3">
+<label class="nx-option-card active d-flex align-items-center gap-2 px-3 py-2 rounded-4 bg-surface-lowest nx-cursor-pointer">
+<input checked="" name="addressType" type="radio">
+<span class="material-symbols-outlined text-primary nx-icon-18">apartment</span>
+<span class="nx-body-sm fw-bold text-on-surface">Nhà riêng / Chung cư (Giao tất cả các ngày)</span>
+</label>
+<label class="nx-option-card d-flex align-items-center gap-2 px-3 py-2 rounded-4 bg-surface-lowest nx-cursor-pointer">
+<input name="addressType" type="radio">
+<span class="material-symbols-outlined text-outline nx-icon-18">business</span>
+<span class="nx-body-sm fw-medium text-on-surface-variant">Cơ quan / Văn phòng (Giao giờ hành chính)</span>
+</label>
+</div>
+</div>
+<!-- Checkbox: Set Default -->
+<div class="pt-1">
+<label class="d-inline-flex align-items-center gap-2 nx-cursor-pointer">
+<input checked="" class="nx-w-4 nx-h-4 rounded-2 text-primary" type="checkbox">
+<span class="nx-body-sm text-on-surface fw-medium">Đặt làm địa chỉ nhận hàng mặc định cho các đơn hàng sau</span>
+</label>
+</div>
+</form>
+</div>
+<!-- Delivery Schedule & Tech Setup Service -->
+<div class="bg-surface-lowest p-3 p-md-4 rounded-4 shadow-sm">
+<h2 class="nx-font-display nx-headline-sm text-on-surface fw-bold d-flex align-items-center gap-2 mb-3">
+<span class="material-symbols-outlined text-primary nx-icon-24">schedule</span>
+            Thời gian giao hàng &amp; Dịch vụ kỹ thuật viên
+          </h2>
+<!-- Time slot pills -->
+<div class="mb-3">
+<label class="d-block nx-label-lg fw-bold text-on-surface mb-2">Khung giờ nhận hàng mong muốn</label>
+<div class="d-grid nx-cols-1 nx-cols-sm-3 gap-3">
+<label class="nx-option-card active p-3 rounded-4 bg-surface-lowest nx-cursor-pointer d-flex flex-column gap-1">
+<div class="d-flex align-items-center justify-content-between">
+<span class="nx-label-md fw-bold text-on-surface">Giờ hành chính</span>
+<input checked="" name="deliveryTime" type="radio">
+</div>
+<span class="nx-body-sm text-outline">08:00 - 17:30 (Thứ 2 - Thứ 7)</span>
+</label>
+<label class="nx-option-card p-3 rounded-4 bg-surface-lowest nx-cursor-pointer d-flex flex-column gap-1">
+<div class="d-flex align-items-center justify-content-between">
+<span class="nx-label-md fw-bold text-on-surface">Buổi tối</span>
+<input name="deliveryTime" type="radio">
+</div>
+<span class="nx-body-sm text-outline">18:00 - 21:00 (Cả cuối tuần)</span>
+</label>
+<label class="nx-option-card p-3 rounded-4 bg-surface-lowest nx-cursor-pointer d-flex flex-column gap-1">
+<div class="d-flex align-items-center justify-content-between">
+<span class="nx-label-md fw-bold text-on-surface">Giao bất kỳ lúc nào</span>
+<input name="deliveryTime" type="radio">
+</div>
+<span class="nx-body-sm text-outline">Giao ngay khi sẵn sàng hàng</span>
+</label>
+</div>
+</div>
+<!-- Driver note -->
+<div class="mb-3">
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1" for="driverNote">Ghi chú vận chuyển cho tài xế</label>
+<div class="nx-input-box align-items-start py-2">
+<textarea class="nx-body-md nx-resize-none" id="driverNote" placeholder="VD: Gọi trước khi giao 15 phút, gửi lễ tân tháp Aqua 2 nếu không gọi được..." rows="2">Gọi trước khi giao 15 phút, gửi lễ tân tháp Aqua 2 nếu không nghe máy.</textarea>
+</div>
+</div>
+<!-- Tech Support On-site Special Request -->
+<div class="p-3 rounded-4 bg-surface-low d-flex align-items-start gap-3">
+<input checked="" class="mt-1 nx-w-5 nx-h-5 rounded-2 text-primary" id="techAssistance" type="checkbox">
+<label class="nx-cursor-pointer user-select-none" for="techAssistance">
+<span class="nx-font-display nx-title-md fw-bold text-on-surface d-block">
+                Yêu cầu chuyên viên kỹ thuật NEXUS hỗ trợ khui seal, dán cường lực &amp; chuyển dữ liệu tận nơi
+              </span>
+<span class="nx-body-sm text-primary fw-bold d-inline-flex align-items-center gap-1 mt-1">
+<span class="material-symbols-outlined nx-icon-16">task_alt</span>
+                Đặc quyền miễn phí cho khách hàng NEXUS Elite Club (Trị giá 500.000₫)
+              </span>
+</label>
+</div>
+</div>
+<!-- Electronic Corporate VAT Invoice (E-Invoice Section) -->
+<div class="bg-surface-lowest p-3 p-md-4 rounded-4 shadow-sm">
+<div class="d-flex align-items-center justify-content-between mb-3">
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-10 rounded-3 bg-surface-high text-primary d-flex align-items-center justify-content-center">
+<span class="material-symbols-outlined nx-icon-24">receipt_long</span>
+</div>
+<div>
+<h2 class="nx-font-display nx-headline-sm text-on-surface fw-bold">Xuất hóa đơn giá trị gia tăng (VAT 10%)</h2>
+<p class="nx-body-sm text-outline">Hóa đơn điện tử hợp lệ của Bộ Tài Chính gửi qua email</p>
+</div>
+</div>
+<!-- Toggle Switch -->
+<div class="form-check form-switch m-0">
+<input checked="" class="form-check-input nx-cursor-pointer" id="vatToggle" onchange="document.getElementById('vatFields').classList.toggle('d-none', !this.checked)" role="switch" style="width: 2.75rem; height: 1.5rem;" type="checkbox">
+</div>
+</div>
+<!-- Extended VAT Fields -->
+<div class="nx-space-y-3 pt-3 border-top border-surface bg-surface-lowest" id="vatFields">
+<div class="d-grid nx-cols-1 nx-cols-md-2 gap-3">
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1">Tên công ty / Tổ chức <span class="text-error">*</span></label>
+<div class="nx-input-box">
+<input class="nx-body-md fw-semibold" placeholder="Nhập tên doanh nghiệp đầy đủ" type="text" value="">
+</div>
+</div>
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1">Mã số thuế doanh nghiệp (MST) <span class="text-error">*</span></label>
+<div class="nx-input-box">
+<input class="nx-body-md fw-semibold" placeholder="Nhập mã số thuế 10 hoặc 13 số" type="text" value="">
+</div>
+</div>
+</div>
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1">Địa chỉ trụ sở theo đăng ký kinh doanh <span class="text-error">*</span></label>
+<div class="nx-input-box">
+<input class="nx-body-md fw-medium" placeholder="Nhập địa chỉ công ty" type="text" value="">
+</div>
+</div>
+<div>
+<label class="d-block nx-label-md fw-bold text-on-surface mb-1">Email nhận hóa đơn điện tử (XML / PDF) <span class="text-error">*</span></label>
+<div class="nx-input-box">
+<input class="nx-body-md fw-semibold" placeholder="ketoan@congty.com" type="email" value="">
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Sticky Order Summary & Checkout Action (12 -> 4 cols: 33.3%) -->
+<div class="nx-span-lg-4 nx-sticky-sidebar nx-space-y-4">
+<!-- Cart Overview Card -->
+<div class="bg-surface-lowest p-3 p-md-4 rounded-4 shadow-sm">
+<div class="d-flex align-items-center justify-content-between pb-3 bg-surface-lowest">
+<div class="d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-primary nx-icon-20">shopping_bag</span>
+<h3 class="nx-font-display nx-title-lg fw-bold text-on-surface">Đơn hàng (3 sản phẩm)</h3>
+</div>
+<a class="nx-label-md text-primary fw-bold nx-hover-underline" data-path="gio-hang" href="#">Sửa giỏ hàng</a>
+</div>
+<!-- Product Item 1 -->
+<div class="py-2 d-flex gap-3">
+<div class="nx-box-16 rounded-4 bg-surface-low p-1 flex-shrink-0 d-flex align-items-center justify-content-center">
+<img alt="Asus ROG Zephyrus G16 premium gaming laptop in eclipse gray finish with vibrant OLED display illuminated against a clean" class="w-100 h-100 nx-object-contain rounded-3" data-alt="Asus ROG Zephyrus G16 premium gaming laptop in eclipse gray finish with vibrant OLED display illuminated against a clean white tech studio setup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkE2pHW_lrp5PRmtFmGnsPoVNY9vPa5kfX54I-94bbtoVncZH5vV6F1HC23fhpKwVZoQ6ykckblQg0A3RmVZVFER6d4LsrPmD7I66_2FHZLY-tVAYVZ4cRnZxrgC9zSpheIEA00R4BMSEGsLVlpNNx9InVR_pOedREZj6xGjG9RSD5UU3jqyFj99AWtn1VrZXzirkrdKLRjOGL5DV2nYEq74D0iRdUxDw0AplFNA">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<h4 class="nx-font-display nx-title-md fw-bold text-on-surface text-truncate">Laptop Asus ROG Zephyrus G16 (2024)</h4>
+<p class="nx-body-sm text-outline">Intel Core Ultra 9 / 32GB / 1TB / RTX 4080</p>
+<div class="d-flex align-items-center justify-content-between mt-1">
+<span class="nx-label-md text-on-surface-variant">SL: <strong class="text-on-surface">1</strong></span>
+<span class="nx-font-display nx-price-card text-primary fw-bold">79.990.000₫</span>
+</div>
+</div>
+</div>
+<!-- Product Item 2 -->
+<div class="py-2 d-flex gap-3">
+<div class="nx-box-16 rounded-4 bg-surface-low p-1 flex-shrink-0 d-flex align-items-center justify-content-center">
+<img loading="lazy" alt="LG UltraFine 27MD5KL-B 5K professional color accurate designer monitor with aluminum stand in bright studio setting" class="w-100 h-100 nx-object-contain rounded-3" data-alt="LG UltraFine 27MD5KL-B 5K professional color accurate designer monitor with aluminum stand in bright studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBxlDZfvetRBe5-IWAJdNYy4XRMNKW_yQTj99tFsSovHM2wF7B3p9tHn6mLpevPqlGfr9I4LT4l8Ex73klRhCiLWSedBmwYfwVnxt905MI2xbBbdPNn7Jj8jpH13K-q3jStU4fCVKuKup79TdnfTuKC58xrdPbyOwADB6AOgNcIRenmhnAHDyxr_-RKssi8myA3MGCjuq5djpD6S3Hb4GGoBBqcO2FZyYOhTOxgiQ">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<h4 class="nx-font-display nx-title-md fw-bold text-on-surface text-truncate">Màn hình LG UltraFine 27MD5KL-B 5K</h4>
+<p class="nx-body-sm text-outline">27 inch IPS 5K Thunderbolt 3 99% DCI-P3</p>
+<div class="d-flex align-items-center justify-content-between mt-1">
+<span class="nx-label-md text-on-surface-variant">SL: <strong class="text-on-surface">1</strong></span>
+<span class="nx-font-display nx-price-card text-primary fw-bold">24.500.000₫</span>
+</div>
+</div>
+</div>
+<!-- Product Item 3 -->
+<div class="py-2 d-flex gap-3">
+<div class="nx-box-16 rounded-4 bg-surface-low p-1 flex-shrink-0 d-flex align-items-center justify-content-center">
+<img loading="lazy" alt="Keychron Q1 Pro custom mechanical keyboard with aluminum frame and PBT keycaps on tech workspace" class="w-100 h-100 nx-object-contain rounded-3" data-alt="Keychron Q1 Pro custom mechanical keyboard with aluminum frame and PBT keycaps on tech workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvhPHezRZK8deO7uVO4wk4O1rJC-reEPzUp58NSsDSMMJOb2BQruQMMDFs-EVHMSHEaELwzdPpU2OMuYPqmqixZnRuwKeQvaM6MP7puY0UC4TIoI1X-XXHy1IcmWqjwz_Gv7Wh0rzx9mZ82EBXbyw_RBAJstIb2wQFQXaE5NjTmsGlmhlEKQjpWVnuESe-zXVqM6EWhxeo9jYQPQDsgrKB5R2RGQUWnGsiyty3VA">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<h4 class="nx-font-display nx-title-md fw-bold text-on-surface text-truncate">Bàn phím cơ Keychron Q1 Pro QMK/VIA</h4>
+<p class="nx-body-sm text-outline">Full nhôm CNC / Hot-swap / Red Switch</p>
+<div class="d-flex align-items-center justify-content-between mt-1">
+<span class="nx-label-md text-on-surface-variant">SL: <strong class="text-on-surface">1</strong></span>
+<span class="nx-font-display nx-price-card text-primary fw-bold">4.890.000₫</span>
+</div>
+</div>
+</div>
+<!-- Free Gifts Section -->
+<div class="mt-2 p-3 bg-surface-low rounded-4">
+<div class="d-flex align-items-center gap-1 text-secondary nx-label-md fw-bold mb-1">
+<span class="material-symbols-outlined nx-icon-16">redeem</span>
+              Quà tặng công nghệ kèm theo (Miễn phí):
+            </div>
+<ul class="list-unstyled mb-0 nx-body-sm text-on-surface nx-space-y-1">
+<li class="d-flex align-items-center justify-content-between">
+<span>• Balo Gaming ROG Archer BP1505</span>
+<span class="fw-semibold text-secondary">0₫ <del class="text-outline nx-label-sm fw-normal">2.190.000₫</del></span>
+</li>
+<li class="d-flex align-items-center justify-content-between">
+<span>• Chuột không dây Asus ROG Gladius III</span>
+<span class="fw-semibold text-secondary">0₫ <del class="text-outline nx-label-sm fw-normal">1.890.000₫</del></span>
+</li>
+</ul>
+</div>
+<!-- Detailed Pricing Ledger -->
+<div class="mt-3 pt-3 nx-space-y-2 bg-surface-lowest">
+<div class="d-flex align-items-center justify-content-between nx-body-md text-on-surface-variant">
+<span>Tổng tiền hàng (3 món):</span>
+<span class="fw-semibold text-on-surface">117.180.000₫</span>
+</div>
+<div class="d-flex align-items-center justify-content-between nx-body-md text-secondary">
+<span class="d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">local_offer</span>
+                Giảm giá khuyến mãi Black Tech:
+              </span>
+<span class="fw-semibold">-7.800.000₫</span>
+</div>
+<div class="d-flex align-items-center justify-content-between nx-body-md text-primary">
+<span class="d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">workspace_premium</span>
+                Chiết khấu NEXUS Elite (1%):
+              </span>
+<span class="fw-semibold">-1.093.800₫</span>
+</div>
+<div class="d-flex align-items-center justify-content-between nx-body-md text-secondary">
+<span class="d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">confirmation_number</span>
+                Voucher NEXUSVIP1M:
+              </span>
+<span class="fw-semibold">-1.000.000₫</span>
+</div>
+<div class="d-flex align-items-center justify-content-between nx-body-md text-on-surface-variant">
+<span>Phí giao hàng NEXUS Express:</span>
+<span class="fw-bold text-primary">MIỄN PHÍ</span>
+</div>
+<div class="d-flex align-items-center justify-content-between nx-body-md text-on-surface-variant" id="shipVatRow">
+<span>Thuế giá trị gia tăng (VAT 10%):</span>
+<span class="fw-semibold text-on-surface" id="shipVatAmount">+10.728.620₫</span>
+</div>
+<div class="pt-3 border-top border-surface bg-surface-lowest d-flex align-items-end justify-content-between">
+<div>
+<span class="nx-font-display nx-title-md fw-bold text-on-surface d-block">Tổng thanh toán:</span>
+<span class="nx-label-sm text-outline" id="shipVatNote">(Đã bao gồm thuế VAT 10%)</span>
+</div>
+<div class="text-end">
+<span class="nx-font-display nx-price-hero fw-bolder d-block" id="shipTotalAmount" style="color: #ea580c;">118.014.820₫</span>
+<span class="nx-label-sm text-secondary fw-bold">Tiết kiệm: 9.893.800₫</span>
+</div>
+</div>
+</div>
+<!-- Checkout Navigation CTA Buttons -->
+<div class="mt-4 nx-space-y-3">
+<a class="w-100 py-3 bg-primary text-on-primary rounded-4 nx-font-display nx-title-lg fw-bold d-flex align-items-center justify-content-center gap-2 shadow nx-transition group" data-path="thanh-toan-bao-mat" href="#">
+<span>TIẾP TỤC ĐẾN BƯỚC THANH TOÁN</span>
+<span class="material-symbols-outlined nx-icon-20 nx-transition">arrow_forward</span>
+</a>
+<a class="w-100 py-2 bg-surface-low nx-hover-bg-high text-on-surface rounded-4 nx-font-display nx-title-md fw-semibold d-flex align-items-center justify-content-center gap-1 nx-transition" data-path="gio-hang" href="#">
+<span class="material-symbols-outlined nx-icon-18">arrow_back</span>
+<span>Quay lại kiểm tra giỏ hàng</span>
+</a>
+</div>
+</div>
+<!-- Trust & Security Assurance Box -->
+<div class="bg-surface-lowest p-3 rounded-4 shadow-sm nx-space-y-3">
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-9 rounded-3 bg-surface-high text-primary d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: &quot;FILL&quot; 1;">security</span>
+</div>
+<div>
+<p class="nx-label-lg fw-bold text-on-surface mb-0">Bảo mật thông tin chuẩn ISO/FIDO2</p>
+<p class="nx-body-sm text-outline mb-0">Địa chỉ &amp; thông tin liên lạc được mã hóa AES-256</p>
+</div>
+</div>
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-9 rounded-3 bg-surface-high text-primary d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: &quot;FILL&quot; 1;">inventory</span>
+</div>
+<div>
+<p class="nx-label-lg fw-bold text-on-surface mb-0">Đồng kiểm tra trước khi nhận</p>
+<p class="nx-body-sm text-outline mb-0">Khui seal, test màn hình &amp; cấu hình tại chỗ</p>
+</div>
+</div>
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-9 rounded-3 bg-surface-high text-secondary d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: &quot;FILL&quot; 1;">support_agent</span>
+</div>
+<div>
+<p class="nx-label-lg fw-bold text-on-surface mb-0">Hotline hỗ trợ đơn hàng 24/7</p>
+<p class="nx-body-sm text-primary fw-bold mb-0">1800 6868 (Cước gọi miễn phí)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main>

@@ -1,0 +1,419 @@
+<main class="w-100 bg-surface nx-main-offset"><div class="d-flex flex-column w-100">
+<div class="w-100 container-xl mx-auto px-3 px-md-4 py-4">
+<!-- Breadcrumb Bar -->
+<nav aria-label="Breadcrumb" class="d-flex align-items-center gap-2 text-on-surface-variant nx-body-sm mb-4">
+<a data-path="trang-chu" class="nx-hover-primary nx-transition d-flex align-items-center gap-1 nx-label-md" href="#">
+<span class="material-symbols-outlined nx-icon-16">home</span>Trang chủ
+      </a>
+<span class="material-symbols-outlined nx-icon-14 text-outline">chevron_right</span>
+<a data-path="tai-khoan" class="nx-hover-primary nx-transition nx-label-md" href="#">Tài khoản của tôi</a>
+<span class="material-symbols-outlined nx-icon-14 text-outline">chevron_right</span>
+<span class="text-primary nx-label-md fw-bold">Quản lý đơn hàng &amp; Tra cứu vận đơn</span>
+</nav>
+<!-- Two-column Account Layout -->
+<div class="d-flex flex-column flex-lg-row gap-4 align-items-start">
+<!-- Left Sidebar (Fixed consistent width across all Account pages) -->
+<aside id="account-sidebar" data-active="tra-cuu-don-hang" class="nx-sidebar-lg flex-shrink-0 d-flex flex-column gap-4"></aside>
+<!-- Right Main Content -->
+<div class="flex-grow-1 w-100 nx-min-w-0 nx-space-y-4">
+<!-- Header & Status Filter Bar -->
+<div class="bg-surface-lowest rounded-4 p-3 shadow-sm nx-space-y-3">
+<div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div>
+<h1 class="nx-font-display nx-headline-sm text-on-surface mb-1">Quản lý Đơn hàng &amp; Vận chuyển</h1>
+<p class="nx-body-sm text-on-surface-variant mb-0">Theo dõi tình trạng đơn đặt hàng, hành trình GPS hỏa tốc và bảo hành</p>
+</div>
+<!-- Quick Search Input -->
+<div class="nx-input-box flex-shrink-0" style="min-width: 260px;">
+<span class="material-symbols-outlined text-outline nx-icon-18 me-2 flex-shrink-0">search</span>
+<input class="nx-body-sm" id="orderSearchInput" placeholder="Tìm mã đơn (#NX-) hoặc sản phẩm..." type="text">
+</div>
+</div>
+<!-- Order Status Tabs -->
+<div class="d-flex align-items-center gap-2 overflow-x-auto pb-1 text-nowrap" id="orderStatusTabs">
+<button class="order-tab-btn px-3 py-1 rounded-pill nx-label-md text-on-surface-variant bg-surface-low nx-hover-bg-high nx-transition" type="button">
+              Tất cả (12)
+            </button>
+<button class="order-tab-btn px-3 py-1 rounded-pill nx-label-md text-on-surface-variant bg-surface-low nx-hover-bg-high nx-transition" type="button">
+              Chờ xác nhận (0)
+            </button>
+<button class="order-tab-btn px-3 py-1 rounded-pill nx-label-md text-on-surface-variant bg-surface-low nx-hover-bg-high nx-transition" type="button">
+              Đang xử lý (1)
+            </button>
+<button class="order-tab-btn active px-3 py-1 rounded-pill nx-label-md bg-primary text-on-primary fw-bold shadow-sm d-flex align-items-center gap-1" type="button">
+<span>Đang vận chuyển</span>
+<span class="bg-white text-primary px-2 rounded-pill nx-label-sm fw-bold">2</span>
+</button>
+<button class="order-tab-btn px-3 py-1 rounded-pill nx-label-md text-on-surface-variant bg-surface-low nx-hover-bg-high nx-transition" type="button">
+              Đã giao (8)
+            </button>
+<button class="order-tab-btn px-3 py-1 rounded-pill nx-label-md text-on-surface-variant bg-surface-low nx-hover-bg-high nx-transition" type="button">
+              Đã hủy (1)
+            </button>
+</div>
+</div>
+<!-- BLOCK 1: LIVE TRACKING CARD (PRIMARY ACTIVE ORDER) -->
+<section class="bg-surface-lowest rounded-4 shadow overflow-hidden position-relative">
+<!-- Live Glow Ambient Accent -->
+<div class="w-100" style="height: 4px; background: linear-gradient(90deg, #0284c7 0%, #38bdf8 55%, #f97316 100%);"></div>
+<div class="p-4 nx-space-y-4">
+<!-- Order Header Info -->
+<div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3 bg-surface-low p-3 rounded-4">
+<div>
+<div class="d-flex align-items-center gap-2 flex-wrap">
+<span class="nx-font-display nx-headline-sm fw-bold text-on-surface font-monospace" id="tracking-active-code">#NX-20250418-8892</span>
+<div class="d-inline-flex align-items-center gap-1 bg-primary-soft text-primary px-2 py-1 rounded-pill nx-label-sm fw-bold">
+<span class="rounded-pill bg-primary d-inline-block" style="width: 8px; height: 8px;"></span>
+<span>ĐANG GIAO HỎA TỐC 2H</span>
+</div>
+</div>
+<p class="nx-body-sm text-on-surface-variant mt-1 mb-0">
+                  Thời gian đặt hàng: <strong class="text-on-surface">14:30 - Thứ sáu, 18/04/2025</strong> • Phương thức: <span class="text-primary fw-semibold">VietQR Pro Đã tất toán</span>
+</p>
+</div>
+<!-- Estimated Delivery Badge -->
+<div class="bg-surface-lowest p-3 rounded-3 shadow-sm d-flex align-items-center gap-3 flex-shrink-0">
+<div class="nx-box-10 rounded-pill bg-secondary-soft text-secondary d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-24">electric_bolt</span>
+</div>
+<div>
+<p class="nx-label-sm text-on-surface-variant text-uppercase mb-0">Dự kiến giao tận nơi</p>
+<p class="nx-font-display nx-title-md text-secondary fw-bold mb-0">Hôm nay, trước 17:30 <span class="nx-label-sm fw-normal text-on-surface-variant">(Còn ~45 phút)</span></p>
+</div>
+</div>
+</div>
+<!-- LIVE STEPPER 5 BƯỚC -->
+<div class="nx-space-y-3">
+<div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+<h3 class="nx-font-display nx-title-md text-on-surface d-flex align-items-center gap-2 mb-0">
+<span class="material-symbols-outlined text-primary nx-icon-20">near_me</span>
+                  Hành trình đơn hàng theo thời gian thực
+                </h3>
+<span class="nx-label-sm text-primary fw-semibold bg-primary-soft px-2 py-1 rounded-pill">GPS tracking kết nối trực tiếp</span>
+</div>
+<!-- Visual Stepper Progress Bar -->
+<div class="position-relative py-2">
+<!-- Connecting Line -->
+<div class="position-absolute bg-surface-high rounded-pill d-none d-md-block" style="top: 27px; left: 10%; right: 10%; height: 3px;">
+<div class="h-100 bg-primary rounded-pill nx-transition" style="width: 75%;"></div>
+</div>
+<!-- 5 Steps Grid -->
+<div class="d-grid nx-cols-1 nx-cols-md-5 gap-3 position-relative z-1">
+<!-- Step 1: Hoàn thành -->
+<div class="d-flex flex-md-column align-items-center gap-3 gap-md-2">
+<div class="nx-box-10 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20">check</span>
+</div>
+<div class="text-start text-md-center">
+<p class="nx-label-md text-on-surface fw-bold mb-0">Đã đặt hàng</p>
+<p class="nx-label-sm text-outline mb-0">14:30 • 18/04</p>
+</div>
+</div>
+<!-- Step 2: Hoàn thành -->
+<div class="d-flex flex-md-column align-items-center gap-3 gap-md-2">
+<div class="nx-box-10 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20">inventory_2</span>
+</div>
+<div class="text-start text-md-center">
+<p class="nx-label-md text-on-surface fw-bold mb-0">Đóng gói kho Q.7</p>
+<p class="nx-label-sm text-outline mb-0">15:00 • Đạt KCS</p>
+</div>
+</div>
+<!-- Step 3: Hoàn thành -->
+<div class="d-flex flex-md-column align-items-center gap-3 gap-md-2">
+<div class="nx-box-10 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center shadow-sm flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20">local_shipping</span>
+</div>
+<div class="text-start text-md-center">
+<p class="nx-label-md text-on-surface fw-bold mb-0">Bàn giao Express</p>
+<p class="nx-label-sm text-outline mb-0">15:45 • Xuất kho</p>
+</div>
+</div>
+<!-- Step 4: ĐANG THỰC HIỆN (Active) -->
+<div class="d-flex flex-md-column align-items-center gap-3 gap-md-2">
+<div class="nx-box-10 rounded-pill bg-secondary text-on-primary d-flex align-items-center justify-content-center shadow flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20">moped</span>
+</div>
+<div class="text-start text-md-center">
+<p class="nx-label-md text-secondary fw-bold mb-0">Đang giao đến bạn</p>
+<p class="nx-label-sm text-secondary fw-semibold mb-0">Cách bạn 1.8km</p>
+</div>
+</div>
+<!-- Step 5: Chưa tới -->
+<div class="d-flex flex-md-column align-items-center gap-3 gap-md-2 opacity-50">
+<div class="nx-box-10 rounded-pill bg-surface-high text-on-surface-variant d-flex align-items-center justify-content-center flex-shrink-0">
+<span class="material-symbols-outlined nx-icon-20">home_pin</span>
+</div>
+<div class="text-start text-md-center">
+<p class="nx-label-md text-on-surface-variant mb-0">Giao hoàn tất</p>
+<p class="nx-label-sm text-outline mb-0">Dự kiến 17:30</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Driver Card & Live Status Box -->
+<div class="bg-surface-low rounded-4 p-3 d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-12 rounded-pill overflow-hidden bg-surface-highest flex-shrink-0">
+<img loading="lazy" alt="Tài xế giao hàng NEXUS Express" class="w-100 h-100 nx-object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRz3Nfk162s14MlOV3VJNGjwN800-5jCm3fA1hgUDFY7KFR4xzzM0dHiJ-sbyRjcp2LEl-X-T2Y6Deig7Kq6slaWlIt_Gad7K2xguy4XGIWTxlwBfUXtvID7GRgJ3-_wTpyAnIx4KGjZ-x2s8rY3BjX8IqsIISNpg9VtkbnYklJ3iI73BwtG3DhgSW5MgMhDvJfqO0FCnkzHwO23v0S2ryBSwb3skUkXpqJqqxmg">
+</div>
+<div>
+<div class="d-flex align-items-center gap-2 flex-wrap">
+<span class="nx-font-display nx-title-md text-on-surface fw-bold">Nguyễn Văn Tuấn</span>
+<span class="nx-label-sm bg-primary-soft text-primary px-2 py-1 rounded-2 fw-bold">Shipper 5★ (4.98)</span>
+</div>
+<p class="nx-body-sm text-on-surface-variant mb-0 mt-1">NEXUS Express Hỏa Tốc • Honda AirBlade • Biển số: <strong class="text-on-surface">59-P1 889.92</strong></p>
+</div>
+</div>
+<div class="d-flex align-items-center gap-2 flex-shrink-0">
+<a class="d-inline-flex align-items-center justify-content-center gap-1 bg-primary text-on-primary nx-label-md px-3 py-2 rounded-3 nx-transition shadow-sm" href="tel:0909112233">
+<span class="material-symbols-outlined nx-icon-18">call</span>
+<span>Gọi tài xế</span>
+</a>
+<button class="d-inline-flex align-items-center justify-content-center gap-1 bg-surface-lowest border border-outline-variant text-on-surface nx-label-md px-3 py-2 rounded-3 nx-hover-bg-high nx-transition" type="button">
+<span class="material-symbols-outlined nx-icon-18 text-primary">chat</span>
+<span>Nhắn tin</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Delivery Address Snapshot -->
+<div class="bg-surface-low rounded-4 p-3 d-flex align-items-start gap-3">
+<span class="material-symbols-outlined text-primary nx-icon-22 flex-shrink-0 mt-1">pin_drop</span>
+<div class="nx-space-y-1">
+<p class="nx-label-md text-on-surface fw-bold mb-0">Địa chỉ nhận hàng:</p>
+<p class="nx-body-md text-on-surface fw-semibold mb-0">Trần Hoàng Nam • 0988 123 456</p>
+<p class="nx-body-sm text-on-surface-variant mb-0">Tầng 18, Toà nhà Bitexco Financial Tower, số 2 Hải Triều, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh</p>
+<p class="nx-label-sm text-secondary fw-semibold mb-0 pt-1">Ghi chú giao: Giao giờ hành chính, gọi trước khi đến 10 phút, gửi lễ tân toà nhà nếu họp.</p>
+</div>
+</div>
+<!-- Products Included in Order -->
+<div class="nx-space-y-3">
+<h4 class="nx-font-display nx-title-md text-on-surface d-flex align-items-center justify-content-between">
+<span>Danh sách thiết bị công nghệ trong kiện hàng (3 sản phẩm)</span>
+<span class="nx-label-sm text-outline">Mã kiện: NK-HCM-8892</span>
+</h4>
+<div class="nx-space-y-3">
+<!-- Product 1: Asus Zephyrus G16 -->
+<div class="d-flex align-items-center gap-3 bg-surface-low p-3 rounded-4 nx-hover-bg-container nx-transition">
+<div class="nx-box-20 rounded-3 overflow-hidden bg-surface-lowest flex-shrink-0 shadow-sm d-flex align-items-center justify-content-center p-1">
+<img loading="lazy" alt="Laptop Gaming cao cấp mỏng nhẹ ASUS ROG Zephyrus G16 màu xám Platinum, màn hình OLED viền siêu mỏng hiển thị đồ hoạ sống" class="w-100 h-100 nx-object-contain" data-alt="Laptop Gaming cao cấp mỏng nhẹ ASUS ROG Zephyrus G16 màu xám Platinum, màn hình OLED viền siêu mỏng hiển thị đồ hoạ sống động, bàn phím LED trắng thanh lịch, góc nghiêng 45 độ trên nền trắng studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARYuPaJk8Wx60mJVvz4RmEgmwZt2pU_fZfmuoj2zILobAW0xNb661efiqUmpGsq7R_QSREcUkrjeCM9HWjT_X6AnJKu9t0HfJ9Df-y2N6xyyJoQJ5uEMbrfc_cUVPgYdORX0YQ-QQsZR0IGDYlVC5msDBiIK95hW6Cm8NrTxI5RIUwfZypEl2TdbhH35mSb_zw1Owrj4iWDL-Nksto8baju1uwIHV33SDFZSsYWQ">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex align-items-center gap-2">
+<span class="bg-primary-soft text-primary nx-label-sm px-2 py-1 rounded-2 fw-bold">Flagship Laptop</span>
+<span class="text-outline nx-label-sm">Bảo hành 24 tháng chính hãng</span>
+</div>
+<h5 class="nx-font-display nx-title-md text-on-surface fw-bold text-truncate">Laptop ASUS ROG Zephyrus G16 (2024) GU605MY OLED</h5>
+<div class="d-flex align-items-center gap-2 mt-1 flex-wrap text-on-surface-variant">
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">Core Ultra 9</span>
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">RTX 4090 16GB</span>
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">32GB LPDDR5X</span>
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">2TB SSD PCIe 4.0</span>
+</div>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card mb-0">79.990.000₫</p>
+<p class="nx-body-sm text-outline mb-0">Số lượng: 01</p>
+</div>
+</div>
+<!-- Product 2: LG UltraFine 5K -->
+<div class="d-flex align-items-center gap-3 bg-surface-low p-3 rounded-4 nx-hover-bg-container nx-transition">
+<div class="nx-box-20 rounded-3 overflow-hidden bg-surface-lowest flex-shrink-0 shadow-sm d-flex align-items-center justify-content-center p-1">
+<img loading="lazy" alt="Màn hình LG UltraFine 5K" class="w-100 h-100 nx-object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoLUOEiODVNPUKPp2sQGJ5lH-I49P1qD4Bli-_WOMfb3tkKH3VS4JYF6ECyq2myLIxogby6x42hdfCg3gst5rv4EjKt7lTA4yv17BtDzC7z8t0wV-96YqxIZgtZuwIL6JUeeP9T0cg2Hg9lcZxof_DuD0TVzpQZc3f4IIoG-r6nA7-_vtpaD54pTCUl4S22wngzV11lWk0ZoPRtK8Ou0_U_xuaOuh38r_x8FVMpA">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex align-items-center gap-2">
+<span class="bg-primary-soft text-primary nx-label-sm px-2 py-1 rounded-2 fw-bold">Pro Display</span>
+<span class="text-outline nx-label-sm">Bảo hành 36 tháng tận nơi</span>
+</div>
+<h5 class="nx-font-display nx-title-md text-on-surface fw-bold text-truncate mb-0 mt-1">Màn hình Đồ Họa LG UltraFine 5K 27MD5KL-B 27 inch IPS</h5>
+<div class="d-flex align-items-center gap-2 mt-1 flex-wrap text-on-surface-variant">
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">5120 x 2880 (5K)</span>
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">DCI-P3 99%</span>
+<span class="bg-surface-lowest px-2 py-1 rounded-2 nx-label-sm fw-semibold text-on-surface">Thunderbolt 3 94W</span>
+</div>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card mb-0">24.500.000₫</p>
+<p class="nx-body-sm text-outline mb-0">Số lượng: 01</p>
+</div>
+</div>
+<!-- Product 3: Keychron Q1 Pro -->
+<div class="d-flex align-items-center gap-3 bg-surface-low p-3 rounded-4 nx-hover-bg-container nx-transition">
+<div class="nx-box-20 rounded-3 overflow-hidden bg-surface-lowest flex-shrink-0 shadow-sm d-flex align-items-center justify-content-center p-1">
+<img loading="lazy" alt="Bàn phím cơ Custom Keychron Q1 Pro" class="w-100 h-100 nx-object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCR5YW8TtwB_kflK9XntXT8x1pl4B08yLS6j2EVwmVkVkQvo91oV0IWTg5xDLsM_EM-FuyWcydS43nQsX6sDhmArjp7xdJc4wH0tvrEcYSUhVnqF5qPj_ZZAJbdQShXeoIPSnfdKbMjpErYIHfpq6sahiYyNdEOVgb3c7p-IQlISSiZgm-JXMU-5Ad-G8AGsiO0fHqWZprR8u0bmFIFUJy-WLNn-v1BN4NzeGXXpw">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex align-items-center gap-2">
+<span class="bg-surface-highest text-on-surface nx-label-sm px-2 py-1 rounded-2 fw-bold">Mechanical Keyboard</span>
+</div>
+<h5 class="nx-font-display nx-title-md text-on-surface fw-bold text-truncate mb-0 mt-1">Bàn phím cơ Custom Keychron Q1 Pro Wireless RGB Hot-swap Red Switch</h5>
+<p class="nx-body-sm text-on-surface-variant mt-1 mb-0">Vỏ nhôm CNC nguyên khối • Kết nối Bluetooth 5.1 &amp; Type-C</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card mb-0">4.890.000₫</p>
+<p class="nx-body-sm text-outline mb-0">Số lượng: 01</p>
+</div>
+</div>
+<!-- Bundle Gifts (0đ) -->
+<div class="bg-secondary-soft rounded-4 p-3 d-flex flex-wrap align-items-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3">
+<div class="nx-box-9 rounded-3 bg-surface-lowest text-secondary d-flex align-items-center justify-content-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined nx-icon-20">featured_seasonal_and_gifts</span>
+</div>
+<div>
+<p class="nx-label-md text-secondary fw-bold mb-0">Quà tặng đặc quyền VIP NEXUS (Kèm theo máy):</p>
+<p class="nx-body-sm text-on-surface-variant mb-0">01 Balo cao cấp ROG Archer Backpack 17 inch + 01 Chuột Gaming ROG Gladius III AimPoint Wireless</p>
+</div>
+</div>
+<span class="nx-label-md text-secondary fw-bold flex-shrink-0">0₫ (Trị giá 3.580.000₫)</span>
+</div>
+</div>
+</div>
+<!-- Order Cost Summary & Final Actions -->
+<div class="pt-3 border-top border-surface d-flex flex-column flex-md-row align-items-md-end justify-content-between gap-3">
+<div class="nx-space-y-1 nx-body-sm text-on-surface-variant">
+<p class="mb-0">Tổng tiền hàng nguyên giá: <span class="fw-semibold text-on-surface">109.380.000₫</span></p>
+<p class="mb-0">Khuyến mãi Voucher VIP Elite: <span class="text-secondary fw-semibold">-2.187.600₫ (Giảm 2%)</span></p>
+<p class="mb-0">Phí vận chuyển Hỏa Tốc 2H: <span class="text-primary fw-semibold">MIỄN PHÍ (VIP Benefit)</span></p>
+<p class="nx-headline-sm nx-font-display text-on-surface fw-bold pt-1 mb-0">
+                  Tổng thanh toán: <span style="color: #ea580c;">107.286.200₫</span>
+</p>
+</div>
+<!-- Action Buttons -->
+<div class="d-flex flex-wrap align-items-center gap-2">
+<button class="d-inline-flex align-items-center gap-1 bg-surface-low border border-outline-variant nx-hover-bg-high text-on-surface px-3 py-2 rounded-3 nx-label-md fw-semibold nx-transition" type="button">
+<span class="material-symbols-outlined nx-icon-18 text-primary">receipt_long</span>
+<span>Tải hóa đơn VAT (PDF)</span>
+</button>
+<button class="d-inline-flex align-items-center gap-1 bg-surface-low border border-outline-variant nx-hover-bg-high text-on-surface px-3 py-2 rounded-3 nx-label-md fw-semibold nx-transition" type="button">
+<span class="material-symbols-outlined nx-icon-18 text-secondary">help_center</span>
+<span>Yêu cầu hỗ trợ giao</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- BLOCK 2: RECENT ORDERS HISTORY -->
+<section class="nx-space-y-3">
+<div class="d-flex align-items-center justify-content-between">
+<h3 class="nx-font-display nx-headline-sm text-on-surface">Đơn hàng gần đây đã hoàn tất</h3>
+<a data-path="lich-su-mua-hang" class="nx-label-md text-primary nx-hover-underline d-flex align-items-center gap-1 fw-semibold" href="#">
+<span>Xem toàn bộ 12 đơn hàng</span>
+<span class="material-symbols-outlined nx-icon-16">arrow_forward</span>
+</a>
+</div>
+<div class="nx-space-y-3">
+<!-- Order Card 1: Sony WH-1000XM5 -->
+<div class="bg-surface-lowest rounded-4 p-3 shadow-sm nx-space-y-3 nx-hover-lift nx-transition">
+<div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between pb-2 gap-2">
+<div class="d-flex align-items-center gap-3">
+<span class="nx-font-display nx-title-md fw-bold text-on-surface">#NX-20250302-6120</span>
+<span class="bg-surface-container text-outline nx-label-sm px-2 py-1 rounded-2">Đặt ngày 02/03/2025</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<span class="rounded-pill bg-primary d-inline-block" style="width: 8px; height: 8px;"></span>
+<span class="nx-label-sm text-primary fw-bold">Giao thành công ngày 03/03/2025</span>
+</div>
+</div>
+<div class="d-flex align-items-center gap-3 py-1">
+<div class="nx-box-16 rounded-3 bg-surface-low flex-shrink-0 d-flex align-items-center justify-content-center p-1">
+<img loading="lazy" alt="Tai nghe chống ồn không dây cao cấp Sony WH-1000XM5 màu đen sang trọng, đệm tai da êm ái, chụp nghiêng trên nền trung tí" class="w-100 h-100 nx-object-contain" data-alt="Tai nghe chống ồn không dây cao cấp Sony WH-1000XM5 màu đen sang trọng, đệm tai da êm ái, chụp nghiêng trên nền trung tính sạch sẽ" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy6Kxi5ZhhRz2xm_Lhhc5Qa_ynbc_WX9WGTEXzUHvnt4CiU7fyQqd19N7VNSQpeNejrxFWg-o9ww-chbcTlMVkjBl2BGPQgantrG6QIeqpl-4keCdOj74NUf9JT-mrS12k9qtR03jEErxk05p96XLrhkSJKku9Hp6MSqduAv6H3DoLsdMJD3oK5q8o6nzKVBKkAef8FLlz5z02dMSYZvjqG0ICBomZuJGhUQhAJA">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<h4 class="nx-font-display nx-title-md text-on-surface text-truncate">Tai nghe Chống Ồn Chủ Động Sony WH-1000XM5 (Black)</h4>
+<p class="nx-body-sm text-on-surface-variant">Chính hãng Sony VN • Bảo hành điện tử kích hoạt đến 03/03/2026</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card text-on-surface">6.990.000₫</p>
+<p class="nx-body-sm text-outline">Số lượng: 01</p>
+</div>
+</div>
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+<div class="d-flex align-items-center gap-1 text-secondary nx-label-sm">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="text-on-surface-variant fw-medium ms-1">Đã đánh giá 5★ ("Chất âm tuyệt vời, ANC đỉnh cao")</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<button class="px-3 py-1 rounded-3 bg-surface-high text-on-surface nx-label-md nx-transition">
+                    Yêu cầu bảo hành
+                  </button>
+<button class="px-3 py-1 rounded-3 bg-primary-fixed text-on-primary-fixed nx-label-md fw-bold nx-transition">
+                    Mua lại đơn này
+                  </button>
+</div>
+</div>
+</div>
+<!-- Order Card 2: Samsung T9 SSD -->
+<div class="bg-surface-lowest rounded-4 p-3 shadow-sm nx-space-y-3 nx-hover-lift nx-transition">
+<div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between pb-2 gap-2">
+<div class="d-flex align-items-center gap-3">
+<span class="nx-font-display nx-title-md fw-bold text-on-surface">#NX-20250115-4419</span>
+<span class="bg-surface-container text-outline nx-label-sm px-2 py-1 rounded-2">Đặt ngày 15/01/2025</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<span class="rounded-pill bg-primary d-inline-block" style="width: 8px; height: 8px;"></span>
+<span class="nx-label-sm text-primary fw-bold">Giao thành công ngày 16/01/2025</span>
+</div>
+</div>
+<div class="d-flex align-items-center gap-3 py-1">
+<div class="nx-box-16 rounded-3 bg-surface-low flex-shrink-0 d-flex align-items-center justify-content-center p-1">
+<img loading="lazy" alt="Ổ cứng di động tốc độ cao Samsung Portable SSD T9 2TB vỏ cao su chống sốc màu đen carbon vân sọc hiện đại, nhỏ gọn kích " class="w-100 h-100 nx-object-contain" data-alt="Ổ cứng di động tốc độ cao Samsung Portable SSD T9 2TB vỏ cao su chống sốc màu đen carbon vân sọc hiện đại, nhỏ gọn kích thước bỏ túi" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbdBK8NLheJ_X1HxQpm1qYdgO8l_fWvh_abn2nCtUc223zdEkyA7O8l2FBzpvzKhHOWjH7T_2l0cAq469-_BWnG1Cn8gX0P40I8I9CWW4h0eUoFD9qbmjJEI2SnYNYr4Xi_Rdj7SGAz_lxS4UGd3tZPQ1WGi06zAuMhZ1e6Mlgx0k6FuBO3vCUnl0SU7sBP4NUxzP0-9vR7KAbxrjgNT6i6Nqw4WMKhrlHKvaNEA">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<h4 class="nx-font-display nx-title-md text-on-surface text-truncate">Ổ cứng di động SSD Samsung T9 2TB USB 3.2 Gen 2x2</h4>
+<p class="nx-body-sm text-on-surface-variant">Tốc độ 2.000MB/s • Bảo hành chính hãng 5 năm (đến 2030)</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card text-on-surface">4.590.000₫</p>
+<p class="nx-body-sm text-outline">Số lượng: 01</p>
+</div>
+</div>
+<div class="d-flex flex-wrap align-items-center justify-content-between gap-3 pt-2">
+<span class="text-on-surface-variant nx-label-sm">Đã thanh toán qua Thẻ tín dụng VISA • Đã xuất hóa đơn điện tử</span>
+<div class="d-flex align-items-center gap-2">
+<button class="px-3 py-1 rounded-3 bg-surface-high text-on-surface nx-label-md nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">rate_review</span>
+<span>Viết đánh giá</span>
+</button>
+<button class="px-3 py-1 rounded-3 bg-primary-fixed text-on-primary-fixed nx-label-md fw-bold nx-transition">
+                    Mua lại đơn này
+                  </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BLOCK 3: NEXUS CARE VIP BANNER -->
+<section class="nx-hero-navy rounded-4 p-4 text-white shadow position-relative overflow-hidden">
+<div class="position-relative z-1 d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+<div class="nx-space-y-1 nx-max-w-xl">
+<div class="d-inline-flex align-items-center gap-1 px-3 py-1 rounded-pill nx-label-sm text-uppercase fw-bold" style="background: rgba(56, 189, 248, 0.2); color: #7dd3fc; border: 1px solid rgba(125, 211, 252, 0.35);">
+<span class="material-symbols-outlined nx-icon-14">verified</span>
+                Đặc quyền dịch vụ NEXUS Care VIP Guarantee
+              </div>
+<h3 class="nx-font-display nx-headline-sm fw-bold text-white mt-2 mb-1">Chính sách 1 Đổi 1 trong 30 ngày &amp; Cứu hộ phần cứng 24/7</h3>
+<p class="nx-body-sm mb-0" style="color: rgba(226, 232, 240, 0.85);">
+                Mọi thiết bị công nghệ phân phối tại NEXUS TECH đều hưởng bảo hành chính hãng chuẩn quốc tế, có kỹ thuật viên kiểm tra tận nơi tại TP. Hồ Chí Minh &amp; Hà Nội.
+              </p>
+</div>
+<div class="d-flex flex-column flex-sm-row flex-md-column gap-2 flex-shrink-0">
+<a class="bg-white text-primary px-4 py-2 rounded-4 nx-label-md fw-bold nx-transition shadow-sm d-flex align-items-center justify-content-center gap-2 text-decoration-none" href="tel:18006868">
+<span class="material-symbols-outlined nx-icon-18">phone_in_talk</span>
+                Hotline ưu tiên: 1800 6868
+              </a>
+<a class="px-4 py-2 rounded-4 nx-label-md fw-semibold text-white text-center text-decoration-none nx-transition" data-path="tai-khoan" href="#" style="background: rgba(255, 255, 255, 0.14); border: 1px solid rgba(255, 255, 255, 0.28);">
+                Tra cứu e-Warranty toàn quốc
+              </a>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div>
+</div></main>

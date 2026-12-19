@@ -1,0 +1,519 @@
+<main class="w-100 bg-surface nx-main-offset"><div class="d-flex flex-column w-100">
+<div class="container-xl mx-auto w-100 px-3 px-md-4 py-4">
+<!-- Breadcrumb -->
+<nav class="d-flex align-items-center gap-2 nx-label-md text-on-surface-variant mb-4 overflow-x-auto text-nowrap">
+<a data-path="trang-chu" class="nx-hover-primary nx-transition d-flex align-items-center gap-1" href="#">
+<span class="material-symbols-outlined nx-icon-16">home</span>
+        Trang chủ
+      </a>
+<span class="material-symbols-outlined nx-icon-14 text-outline-variant">chevron_right</span>
+<a data-path="tai-khoan" class="nx-hover-primary nx-transition" href="#">Tài khoản của tôi</a>
+<span class="material-symbols-outlined nx-icon-14 text-outline-variant">chevron_right</span>
+<span class="text-on-surface fw-semibold">Lịch sử mua hàng &amp; Đã giao</span>
+</nav>
+<!-- Main Two-Column Layout -->
+<div class="d-flex flex-column flex-lg-row gap-4 align-items-start">
+<!-- CỘT TRÁI: Sidebar Tài Khoản -->
+<aside id="account-sidebar" data-active="lich-su-mua-hang" class="nx-sidebar-lg flex-shrink-0 d-flex flex-column gap-4"></aside>
+<!-- CỘT PHẢI: Nội dung Chính -->
+<div class="flex-grow-1 w-100 nx-min-w-0 nx-space-y-4">
+<!-- Header Section -->
+<div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div>
+<h1 class="nx-font-display nx-headline-md text-on-surface fw-bolder">Lịch sử mua hàng &amp; Đã giao</h1>
+<p class="nx-body-md text-on-surface-variant mt-1">Xem lại toàn bộ 8 đơn hàng đã giao thành công, tải hóa đơn điện tử VAT và quản lý yêu cầu bảo hành nhanh.</p>
+</div>
+<div class="flex-shrink-0 d-flex align-items-center gap-2">
+<button class="d-inline-flex align-items-center gap-2 bg-surface-lowest nx-hover-bg-container border border-outline-variant px-3 py-2 rounded-3 nx-label-md text-on-surface fw-semibold nx-transition shadow-xs">
+<span class="material-symbols-outlined nx-icon-18 text-primary">download</span>
+<span>Xuất báo cáo chi tiêu</span>
+</button>
+</div>
+</div>
+<!-- 4 Stats Cards -->
+<div class="d-grid nx-cols-2 nx-cols-lg-4 gap-3">
+<div class="bg-surface-lowest rounded-4 p-3 border border-surface shadow-sm d-flex flex-column justify-content-between">
+<div class="d-flex align-items-center justify-content-between text-on-surface-variant mb-2">
+<span class="nx-label-sm fw-medium">Tổng chi tiêu tích lũy</span>
+<span class="material-symbols-outlined nx-icon-18 text-primary">payments</span>
+</div>
+<div>
+<p class="nx-font-display nx-title-lg fw-bold text-on-surface mb-0">164.820.000₫</p>
+<div class="d-flex align-items-center gap-1 nx-label-sm text-primary fw-semibold mt-1">
+<span class="material-symbols-outlined nx-icon-14">trending_up</span>
+<span>+12.5% so với 2024</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-lowest rounded-4 p-3 border border-surface shadow-sm d-flex flex-column justify-content-between">
+<div class="d-flex align-items-center justify-content-between text-on-surface-variant mb-2">
+<span class="nx-label-sm fw-medium">Đơn hàng hoàn tất</span>
+<span class="material-symbols-outlined nx-icon-18 text-primary">task_alt</span>
+</div>
+<div>
+<p class="nx-font-display nx-headline-sm fw-bold text-on-surface mb-0">8 <span class="nx-body-sm fw-normal text-on-surface-variant">đơn hàng</span></p>
+<p class="nx-label-sm text-on-surface-variant mt-1 mb-0">100% giao đúng hạn</p>
+</div>
+</div>
+<div class="bg-surface-lowest rounded-4 p-3 border border-surface shadow-sm d-flex flex-column justify-content-between">
+<div class="d-flex align-items-center justify-content-between text-on-surface-variant mb-2">
+<span class="nx-label-sm fw-medium">Điểm tích lũy nhận</span>
+<span class="material-symbols-outlined nx-icon-18 text-secondary">stars</span>
+</div>
+<div>
+<p class="nx-font-display nx-headline-sm fw-bold text-secondary mb-0">+3.280 <span class="nx-body-sm fw-normal text-on-surface-variant">pts</span></p>
+<p class="nx-label-sm text-on-surface-variant mt-1 mb-0">Quy đổi: 328.000₫</p>
+</div>
+</div>
+<div class="bg-surface-lowest rounded-4 p-3 border border-surface shadow-sm d-flex flex-column justify-content-between">
+<div class="d-flex align-items-center justify-content-between text-on-surface-variant mb-2">
+<span class="nx-label-sm fw-medium">Đang trong bảo hành</span>
+<span class="material-symbols-outlined nx-icon-18 text-primary">verified</span>
+</div>
+<div>
+<p class="nx-font-display nx-headline-sm fw-bold text-on-surface mb-0">5 <span class="nx-body-sm fw-normal text-on-surface-variant">thiết bị</span></p>
+<p class="nx-label-sm text-primary fw-semibold mt-1 mb-0">e-Warranty hoạt động</p>
+</div>
+</div>
+</div>
+<!-- Filter & Search Bar -->
+<div class="bg-surface-lowest rounded-4 p-3 shadow-sm border border-surface">
+<div class="d-grid nx-cols-1 nx-cols-md-12 gap-3">
+<!-- Search Input -->
+<div class="nx-span-md-6 nx-input-box">
+<span class="material-symbols-outlined text-outline nx-icon-18 me-2 flex-shrink-0">search</span>
+<input class="nx-body-sm fw-medium" id="historySearchInput" placeholder="Tìm theo tên sản phẩm, mã đơn (#NX-...), số Serial..." type="text">
+</div>
+<!-- Time Filter Dropdown -->
+<div class="nx-span-md-3 nx-input-box">
+<select class="nx-body-sm fw-medium nx-cursor-pointer" id="historyTimeFilter">
+<option selected="">Tất cả thời gian</option>
+<option>Năm 2025 (Mới nhất)</option>
+<option>Năm 2024</option>
+<option>30 ngày qua</option>
+</select>
+<span class="material-symbols-outlined position-absolute end-0 me-2 text-outline nx-icon-18 pe-none">expand_more</span>
+</div>
+<!-- Category Filter Dropdown -->
+<div class="nx-span-md-3 nx-input-box">
+<select class="nx-body-sm fw-medium nx-cursor-pointer" id="historyCatFilter">
+<option selected="">Tất cả ngành hàng</option>
+<option>Laptop &amp; PC</option>
+<option>Màn hình chuyên nghiệp</option>
+<option>Thiết bị Âm thanh</option>
+<option>Linh kiện &amp; Phụ kiện</option>
+</select>
+<span class="material-symbols-outlined position-absolute end-0 me-2 text-outline nx-icon-18 pe-none">expand_more</span>
+</div>
+</div>
+</div>
+<!-- LIST OF ORDERS -->
+<div class="nx-space-y-3">
+<!-- ORDER 1 -->
+<article class="bg-surface-lowest rounded-4 shadow-sm border border-surface overflow-hidden nx-hover-lift nx-transition">
+<!-- Header đơn hàng -->
+<div class="bg-surface-low px-3 py-2 d-flex flex-wrap align-items-center justify-content-between gap-3 border-bottom border-surface">
+<div class="d-flex flex-wrap align-items-center gap-3">
+<div class="d-flex align-items-center gap-1">
+<span class="nx-label-sm text-on-surface-variant fw-medium">MÃ ĐƠN:</span>
+<span class="nx-font-display nx-title-md fw-bold text-primary font-monospace">#NX-20250302-6120</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đặt ngày: <span class="fw-semibold text-on-surface">02/03/2025</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16 text-tertiary">bolt</span>
+                  Đã giao: <span class="fw-semibold text-on-surface">03/03/2025 (NEXUS Express 2H)</span>
+</div>
+</div>
+<!-- Status badge -->
+<div class="d-inline-flex align-items-center gap-1 px-3 py-1 rounded-pill bg-success-subtle text-success nx-label-md fw-bold">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span>Giao thành công</span>
+</div>
+</div>
+<!-- Nội dung chi tiết đơn hàng -->
+<div class="p-3 p-md-4 nx-space-y-3">
+<!-- Sản phẩm chính -->
+<div class="d-flex flex-column flex-sm-row gap-3 align-items-start">
+<div class="nx-box-20 rounded-4 bg-surface-low flex-shrink-0 p-1 border border-surface overflow-hidden">
+<img loading="lazy" alt="Tai nghe chống ồn over-ear cao cấp Sony WH-1000XM5 màu đen nhám đặt trên nền tối giản với ánh sáng phản chiếu hiện đại, " class="w-100 h-100 nx-object-contain rounded-3" data-alt="Tai nghe chống ồn over-ear cao cấp Sony WH-1000XM5 màu đen nhám đặt trên nền tối giản với ánh sáng phản chiếu hiện đại, phô diễn đệm tai êm ái và quai đeo thanh mảnh tinh tế." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKcvaosDCHnph-n5X5JdOlejbMv3p631XYurHESkIuWKYdBW3j0F0TX9h3PGyEerWqErKWvBCwKIqVyVMbQPcGGibwhV-e3mLQf2dq0g0DBuJuvRH17pNBXG0Q1p47gmt_6XPPJhMo7UD7PfuwuQgJEfH0--ta8UBSZEZHlM3C-Hd8egSOdFKFOzoWDRGTVUfa2Cvq7tsQP9Pa0H54tSaAqXdw87pohXOd3Db6HQ">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex flex-column flex-md-row align-items-md-start justify-content-between gap-2">
+<div>
+<div class="d-flex align-items-center gap-2 mb-1">
+<span class="bg-primary-soft text-primary nx-label-sm fw-bold px-2 py-1 rounded-2">SONY CHÍNH HÃNG VN</span>
+<span class="text-on-surface-variant nx-icon-14 font-monospace">S/N: SN-WH5-99214A</span>
+</div>
+<h3 class="nx-font-display nx-title-md fw-bold text-on-surface nx-hover-primary nx-transition nx-cursor-pointer lh-sm">
+                        Tai nghe Chống Ồn Chủ Động SONY WH-1000XM5 (Black) - Chính hãng Sony VN
+                      </h3>
+<p class="nx-body-sm text-on-surface-variant mt-1">Màu sắc: Đen nhám • Bluetooth 5.2 LDAC • Thời lượng pin 30h</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card text-on-surface fw-bold">6.990.000₫</p>
+<p class="nx-body-sm text-on-surface-variant">SL: 01</p>
+</div>
+</div>
+<!-- Quà tặng kèm -->
+<div class="mt-3 bg-surface-low rounded-3 p-2 px-3 d-flex align-items-center justify-content-between border border-surface">
+<div class="d-flex align-items-center gap-2 nx-body-sm">
+<span class="material-symbols-outlined nx-icon-18 text-secondary">card_giftcard</span>
+<span class="fw-semibold text-secondary">Quà tặng kèm:</span>
+<span class="text-on-surface fw-medium">Giá treo tai nghe nhôm nguyên khối NEXUS Metal Stand</span>
+<span class="text-on-surface-variant text-decoration-line-through nx-label-sm">450.000₫</span>
+</div>
+<span class="nx-label-sm fw-bold text-secondary bg-secondary-fixed px-2 py-1 rounded-2 flex-shrink-0">MIỄN PHÍ</span>
+</div>
+<!-- Thông tin bảo hành e-Warranty -->
+<div class="mt-2 d-flex flex-wrap align-items-center gap-3 nx-fs-xs text-on-surface-variant">
+<div class="d-flex align-items-center gap-1 text-primary fw-semibold">
+<span class="material-symbols-outlined nx-icon-16">verified_user</span>
+<span>e-Warranty kích hoạt đến 03/03/2026</span>
+</div>
+<span class="text-outline-variant">•</span>
+<span class="bg-surface-high px-2 py-1 rounded-2 nx-icon-14 fw-medium text-on-surface">Còn 320 ngày bảo hành</span>
+</div>
+<!-- Đánh giá đã gửi -->
+<div class="mt-3 pt-3 border-top border-surface d-flex flex-wrap align-items-center gap-2">
+<div class="d-flex text-warning">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">star</span>
+</div>
+<span class="nx-body-sm text-on-surface fst-italic">"Chất âm tuyệt vời, ANC đỉnh cao, giao hàng chỉ trong 1h30p"</span>
+<span class="nx-label-sm text-on-surface-variant ms-auto">Đã đánh giá 04/03</span>
+</div>
+</div>
+</div>
+<!-- Thanh toán & Action buttons -->
+<div class="pt-3 border-top border-surface d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-2 nx-fs-xs text-on-surface-variant">
+<span class="material-symbols-outlined nx-icon-18 text-outline">credit_card</span>
+<span>Thanh toán qua: <strong class="text-on-surface fw-semibold">Thẻ tín dụng Visa (**** 8820)</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Tổng tiền: <strong class="nx-font-display nx-price-card text-primary fw-bold">6.990.000₫</strong></span>
+</div>
+<div class="d-flex flex-wrap align-items-center gap-2">
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-bg-container nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">receipt_long</span>
+                    Tải hóa đơn VAT
+                  </button>
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-primary nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">build</span>
+                    Yêu cầu bảo hành / Sửa chữa
+                  </button>
+<button class="px-3 py-1 rounded-3 bg-primary text-on-primary nx-label-md fw-bold nx-transition shadow-xs nx-hover-lift d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">shopping_cart</span>
+                    Mua lại đơn này
+                  </button>
+</div>
+</div>
+</div>
+</article>
+<!-- ORDER 2 -->
+<article class="bg-surface-lowest rounded-4 shadow-sm border border-surface overflow-hidden nx-hover-lift nx-transition">
+<div class="bg-surface-low px-3 py-2 d-flex flex-wrap align-items-center justify-content-between gap-3 border-bottom border-surface">
+<div class="d-flex flex-wrap align-items-center gap-3">
+<div class="d-flex align-items-center gap-1">
+<span class="nx-label-sm text-on-surface-variant fw-medium">MÃ ĐƠN:</span>
+<span class="nx-font-display nx-title-md fw-bold text-primary font-monospace">#NX-20250115-4419</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đặt ngày: <span class="fw-semibold text-on-surface">15/01/2025</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đã giao: <span class="fw-semibold text-on-surface">16/01/2025</span>
+</div>
+</div>
+<div class="d-inline-flex align-items-center gap-1 px-3 py-1 rounded-pill bg-success-subtle text-success nx-label-md fw-bold">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span>Giao thành công</span>
+</div>
+</div>
+<div class="p-3 p-md-4 nx-space-y-3">
+<div class="d-flex flex-column flex-sm-row gap-3 align-items-start">
+<div class="nx-box-20 rounded-4 bg-surface-low flex-shrink-0 p-1 border border-surface overflow-hidden">
+<img loading="lazy" alt="Ổ cứng di động SSD Samsung T9 2TB màu đen xám công nghiệp bọc vân cao su chống va đập, cổng Type-C tốc độ cao, thiết kế " class="w-100 h-100 nx-object-contain rounded-3" data-alt="Ổ cứng di động SSD Samsung T9 2TB màu đen xám công nghiệp bọc vân cao su chống va đập, cổng Type-C tốc độ cao, thiết kế nhỏ gọn trong lòng bàn tay trên mặt bàn kỹ thuật." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDH51oO2ctjvLDVOHBGLT3CUJOxTBx82-Hq_7ZeM7e4BiQeBqnYEIJ6bJOyX88AzkBNJUzqQYKgtxdTtXablXHbY20uA16642hFx1CdeupiTyqITD5c5u7Hb0XCCbWDEx4iq1NkTxJiA1f3Z3KBtrhBcmKYNZwt6VkLdNsFHU9J3_04SPL4YAJvne6mdO59wcv3ux-Lkj4MkIQKADdjSiiyleNP06t8NIcfCFd3BQ">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex flex-column flex-md-row align-items-md-start justify-content-between gap-2">
+<div>
+<div class="d-flex align-items-center gap-2 mb-1">
+<span class="bg-primary-soft text-primary nx-label-sm fw-bold px-2 py-1 rounded-2">SAMSUNG OFFICIAL</span>
+<span class="text-on-surface-variant nx-icon-14 font-monospace">S/N: MU-PG2T0B-9021</span>
+</div>
+<h3 class="nx-font-display nx-title-md fw-bold text-on-surface nx-hover-primary nx-transition nx-cursor-pointer lh-sm">
+                        Ổ cứng di động SSD Samsung T9 2TB USB 3.2 Gen 2x2 (Tốc độ 2.000MB/s) - Chính hãng 5 năm
+                      </h3>
+<p class="nx-body-sm text-on-surface-variant mt-1">Dung lượng: 2TB • Tốc độ đọc/ghi 2.000MB/s • Chống rơi vỡ 3m</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card text-on-surface fw-bold">4.590.000₫</p>
+<p class="nx-body-sm text-on-surface-variant">SL: 01</p>
+</div>
+</div>
+<div class="mt-3 d-flex flex-wrap align-items-center gap-3 nx-fs-xs text-on-surface-variant">
+<div class="d-flex align-items-center gap-1 text-primary fw-semibold">
+<span class="material-symbols-outlined nx-icon-16">verified_user</span>
+<span>Bảo hành chính hãng 5 năm đến 16/01/2030</span>
+</div>
+<span class="text-outline-variant">•</span>
+<span class="bg-success-subtle text-success fw-semibold px-2 py-1 rounded-2 nx-icon-14">Còn 1.740 ngày bảo hành</span>
+</div>
+</div>
+</div>
+<div class="pt-3 border-top border-surface d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-2 nx-fs-xs text-on-surface-variant">
+<span class="material-symbols-outlined nx-icon-18 text-outline">account_balance_wallet</span>
+<span>Thanh toán qua: <strong class="text-on-surface fw-semibold">Ví điện tử MoMo</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Tổng tiền: <strong class="nx-font-display nx-price-card text-primary fw-bold">4.590.000₫</strong></span>
+</div>
+<div class="d-flex flex-wrap align-items-center gap-2">
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-bg-container nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">receipt_long</span>
+                    Tải hóa đơn VAT
+                  </button>
+<button class="px-3 py-1 rounded-3 border border-secondary text-secondary nx-label-md fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">rate_review</span>
+                    Viết đánh giá (+50 điểm)
+                  </button>
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-primary nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">build</span>
+                    Yêu cầu bảo hành
+                  </button>
+<button class="px-3 py-1 rounded-3 bg-primary text-on-primary nx-label-md fw-bold nx-transition shadow-xs d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">shopping_cart</span>
+                    Mua lại đơn này
+                  </button>
+</div>
+</div>
+</div>
+</article>
+<!-- ORDER 3 (Đa sản phẩm & Combo) -->
+<article class="bg-surface-lowest rounded-4 shadow-sm border border-surface overflow-hidden nx-hover-lift nx-transition">
+<div class="bg-surface-low px-3 py-2 d-flex flex-wrap align-items-center justify-content-between gap-3 border-bottom border-surface">
+<div class="d-flex flex-wrap align-items-center gap-3">
+<div class="d-flex align-items-center gap-1">
+<span class="nx-label-sm text-on-surface-variant fw-medium">MÃ ĐƠN:</span>
+<span class="nx-font-display nx-title-md fw-bold text-primary font-monospace">#NX-20241128-1092</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đặt ngày: <span class="fw-semibold text-on-surface">28/11/2024</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đã giao: <span class="fw-semibold text-on-surface">29/11/2024</span>
+</div>
+<span class="bg-secondary-container text-on-secondary-container nx-label-sm fw-bold px-2 py-1 rounded-2">Black Friday Sale</span>
+</div>
+<div class="d-inline-flex align-items-center gap-1 px-3 py-1 rounded-pill bg-success-subtle text-success nx-label-md fw-bold">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span>Giao thành công</span>
+</div>
+</div>
+<div class="p-3 p-md-4 nx-space-y-3">
+<!-- Item 1 -->
+<div class="d-flex flex-column flex-sm-row gap-3 align-items-start">
+<div class="nx-box-16 rounded-4 bg-surface-low flex-shrink-0 p-1 border border-surface overflow-hidden">
+<img loading="lazy" alt="Chuột công thái học không dây Logitech MX Master 3S for Mac màu xám nhạt Pale Grey đặt trên bàn làm việc tối giản, góc n" class="w-100 h-100 nx-object-contain rounded-3" data-alt="Chuột công thái học không dây Logitech MX Master 3S for Mac màu xám nhạt Pale Grey đặt trên bàn làm việc tối giản, góc nghiêng khoe nút cuộn MagSpeed kim loại cao cấp." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBazLAl72IdHPpLvyyI4_VrAmva5WufXtXtaWy-ELQR9Y-trCU79rgKb6gwHRh7ZG0uXJqwcM5q5BXLqqgYqdFDQKZKoR4iwdZa0-VTjY30tG9ps3PT7uIK6bHnubUR1Y9fDADup7T-ANNy_I0eQcEqvuFPWG5ZWbp-7HyqcG81ZErWVbrKAWCdNcjYChuiEeBOAy212fcZOMczTrvl9ktl93fwlEIVMA4i_Tl5fw">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex align-items-start justify-content-between gap-2">
+<div>
+<h4 class="nx-font-display nx-title-md fw-bold text-on-surface nx-hover-primary nx-transition nx-cursor-pointer">
+                        Chuột công thái học Logitech MX Master 3S for Mac (Pale Grey)
+                      </h4>
+<p class="nx-body-sm text-on-surface-variant">Cảm biến 8K DPI Quiet Clicks • Kết nối 3 thiết bị • Bảo hành 12T</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-title-md text-on-surface fw-bold">2.190.000₫</p>
+<p class="nx-body-sm text-on-surface-variant">SL: 01</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="d-flex flex-column flex-sm-row gap-3 align-items-start pt-3 border-top border-surface">
+<div class="nx-box-16 rounded-4 bg-surface-low flex-shrink-0 p-1 border border-surface overflow-hidden">
+<img loading="lazy" alt="Bàn phím cơ siêu mỏng NuPhy Air75 V2 Low-Profile Wireless keycap PBT nhiều màu rực rỡ, switch Cowberry, khung nhôm anode" class="w-100 h-100 nx-object-contain rounded-3" data-alt="Bàn phím cơ siêu mỏng NuPhy Air75 V2 Low-Profile Wireless keycap PBT nhiều màu rực rỡ, switch Cowberry, khung nhôm anode trắng bạc hiện đại trên bàn làm việc lập trình viên." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3OTmfd2a5Qe6NTgA50AyuWjwv2dHiJz9BuhAulNgSKLZWR1nIeAGJbiBft9ZVgOZRG3kI4NC6MdvNgoY4OJtWOrjHUhwRaGgg5V84ey_hzn3OKnjvuo-TIQXVhKmk573Ev3vv3m13N4zuk-jRXVdq3Pe5-XSZl4G8K6mpTNJjObgbFsjbx2NZR4XKSgb51Pf4_RX2dosbL2IacFFmC6ewqexWd6G_FnMX5EK_VA">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex align-items-start justify-content-between gap-2">
+<div>
+<h4 class="nx-font-display nx-title-md fw-bold text-on-surface nx-hover-primary nx-transition nx-cursor-pointer">
+                        Bàn phím cơ không dây NuPhy Air75 V2 Low-Profile Wireless (Cowberry Switch)
+                      </h4>
+<p class="nx-body-sm text-on-surface-variant">75% Layout • Hot-swap RGB • 1000Hz Polling Rate • Bảo hành 24T</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-title-md text-on-surface fw-bold">2.850.000₫</p>
+<p class="nx-body-sm text-on-surface-variant">SL: 01</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Coupon discount note -->
+<div class="bg-surface-low rounded-3 p-2 d-flex align-items-center justify-content-between nx-fs-xs">
+<div class="d-flex align-items-center gap-1 text-secondary fw-medium">
+<span class="material-symbols-outlined nx-icon-16">local_activity</span>
+<span>Áp dụng Voucher VIP Black Friday:</span>
+<span class="font-monospace fw-bold">NEXUSVIP300K</span>
+</div>
+<span class="fw-bold text-secondary">-300.000₫</span>
+</div>
+<!-- Payment & Action -->
+<div class="pt-3 border-top border-surface d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-2 nx-fs-xs text-on-surface-variant">
+<span class="material-symbols-outlined nx-icon-18 text-outline">phone_iphone</span>
+<span>Thanh toán qua: <strong class="text-on-surface fw-semibold">Apple Pay</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Tổng thanh toán: <strong class="nx-font-display nx-price-card text-primary fw-bold">4.740.000₫</strong></span>
+</div>
+<div class="d-flex flex-wrap align-items-center gap-2">
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-bg-container nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">receipt_long</span>
+                    Tải hóa đơn VAT
+                  </button>
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-primary nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">autorenew</span>
+                    Yêu cầu đổi trả / Hỗ trợ
+                  </button>
+<button class="px-3 py-1 rounded-3 bg-primary text-on-primary nx-label-md fw-bold nx-transition shadow-xs d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">shopping_cart</span>
+                    Mua lại các sản phẩm này
+                  </button>
+</div>
+</div>
+</div>
+</article>
+<!-- ORDER 4 -->
+<article class="bg-surface-lowest rounded-4 shadow-sm border border-surface overflow-hidden nx-hover-lift nx-transition">
+<div class="bg-surface-low px-3 py-2 d-flex flex-wrap align-items-center justify-content-between gap-3 border-bottom border-surface">
+<div class="d-flex flex-wrap align-items-center gap-3">
+<div class="d-flex align-items-center gap-1">
+<span class="nx-label-sm text-on-surface-variant fw-medium">MÃ ĐƠN:</span>
+<span class="nx-font-display nx-title-md fw-bold text-primary font-monospace">#NX-20240910-0388</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đặt ngày: <span class="fw-semibold text-on-surface">10/09/2024</span>
+</div>
+<span class="text-outline-variant d-none d-sm-inline">•</span>
+<div class="nx-body-sm text-on-surface-variant">
+                  Đã giao: <span class="fw-semibold text-on-surface">12/09/2024</span>
+</div>
+</div>
+<div class="d-inline-flex align-items-center gap-1 px-3 py-1 rounded-pill bg-success-subtle text-success nx-label-md fw-bold">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span>Giao thành công</span>
+</div>
+</div>
+<div class="p-3 p-md-4 nx-space-y-3">
+<div class="d-flex flex-column flex-sm-row gap-3 align-items-start">
+<div class="nx-box-20 rounded-4 bg-surface-low flex-shrink-0 p-1 border border-surface overflow-hidden">
+<img loading="lazy" alt="Màn hình đồ họa chuyên nghiệp ASUS ProArt PA278CV 27 inch viền mỏng vô cực, chân đế kim loại công thái học hiển thị bảng" class="w-100 h-100 nx-object-contain rounded-3" data-alt="Màn hình đồ họa chuyên nghiệp ASUS ProArt PA278CV 27 inch viền mỏng vô cực, chân đế kim loại công thái học hiển thị bảng màu chỉnh sửa hình ảnh chuẩn Calman Verified rực rỡ." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZ5qdlF-7WIJFjpHjR7giZghEFlsAVHvU8y3eGf2FnbPi3nBCH9lnDSpkVitpQ7RPg3lzATe_WF2BWtPTThJsmTS7Sj9QE_rJlHbqtv5VHNH7aFnv7OuvoGDJMmmCMbKCEmLKmlbz_oqmcvV_GQqHO9BHFarTzPFfFh0fq0pnUsO3wn3pGkW8V-jK7lK5AVyRl6KjBW8Cs9SyfxXV3N9j8p95KweufaoJw3jZwMw">
+</div>
+<div class="flex-grow-1 nx-min-w-0">
+<div class="d-flex flex-column flex-md-row align-items-md-start justify-content-between gap-2">
+<div>
+<div class="d-flex align-items-center gap-2 mb-1">
+<span class="bg-primary-soft text-primary nx-label-sm fw-bold px-2 py-1 rounded-2">ASUS PROART VN</span>
+<span class="text-on-surface-variant nx-icon-14 font-monospace">S/N: PA278-88301B</span>
+</div>
+<h3 class="nx-font-display nx-title-md fw-bold text-on-surface nx-hover-primary nx-transition nx-cursor-pointer lh-sm">
+                        Màn hình chuyên đồ họa ASUS ProArt PA278CV 27 inch 2K IPS 100% sRGB Calman Verified
+                      </h3>
+<p class="nx-body-sm text-on-surface-variant mt-1">Độ phân giải 2K WQHD (2560 x 1440) • Type-C 65W PD • Chân đế xoay 90 độ</p>
+</div>
+<div class="text-end flex-shrink-0">
+<p class="nx-font-display nx-price-card text-on-surface fw-bold">8.990.000₫</p>
+<p class="nx-body-sm text-on-surface-variant">SL: 01</p>
+</div>
+</div>
+<div class="mt-3 d-flex flex-wrap align-items-center gap-3 nx-fs-xs text-on-surface-variant">
+<div class="d-flex align-items-center gap-1 text-primary fw-semibold">
+<span class="material-symbols-outlined nx-icon-16">verified_user</span>
+<span>Bảo hành tận nơi ASUS Onsite Service 36 tháng đến 12/09/2027</span>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-3 border-top border-surface d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+<div class="d-flex align-items-center gap-2 nx-fs-xs text-on-surface-variant">
+<span class="material-symbols-outlined nx-icon-18 text-outline">qr_code_2</span>
+<span>Thanh toán qua: <strong class="text-on-surface fw-semibold">Chuyển khoản QR VietQR</strong></span>
+<span class="text-outline-variant">•</span>
+<span>Tổng tiền: <strong class="nx-font-display nx-price-card text-primary fw-bold">8.990.000₫</strong></span>
+</div>
+<div class="d-flex flex-wrap align-items-center gap-2">
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-bg-container nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">receipt_long</span>
+                    Tải hóa đơn VAT
+                  </button>
+<button class="px-3 py-1 rounded-3 border border-outline-variant nx-hover-primary nx-label-md text-on-surface fw-semibold nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">home_repair_service</span>
+                    Yêu cầu bảo hành tận nơi
+                  </button>
+<button class="px-3 py-1 rounded-3 bg-primary text-on-primary nx-label-md fw-bold nx-transition shadow-xs d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">shopping_cart</span>
+                    Mua lại đơn này
+                  </button>
+</div>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination Section -->
+<div class="bg-surface-lowest rounded-4 p-3 shadow-sm border border-surface d-flex flex-column flex-sm-row align-items-center justify-content-between gap-3">
+<p class="nx-body-sm text-on-surface-variant">
+            Hiển thị <span class="fw-bold text-on-surface">4</span> trên <span class="fw-bold text-on-surface">8</span> đơn hàng đã giao thành công
+          </p>
+<div class="d-flex align-items-center gap-1">
+<button aria-label="Trang trước" class="nx-box-9 rounded-3 border border-outline-variant d-flex align-items-center justify-content-center text-outline nx-transition disabled:opacity-40" disabled="">
+<span class="material-symbols-outlined nx-icon-18">chevron_left</span>
+</button>
+<button class="nx-box-9 rounded-3 bg-primary text-on-primary nx-label-md fw-bold shadow-xs">1</button>
+<button class="nx-box-9 rounded-3 border border-outline-variant nx-hover-bg-container text-on-surface nx-label-md fw-semibold nx-transition">2</button>
+<button aria-label="Trang tiếp theo" class="nx-box-9 rounded-3 border border-outline-variant d-flex align-items-center justify-content-center text-on-surface nx-hover-bg-container nx-transition">
+<span class="material-symbols-outlined nx-icon-18">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Guarantee & Assurance Bottom Banner -->
+<div class="rounded-4 nx-soft-gradient p-4 p-md-4 border border-surface-container-highest shadow-xs">
+<div class="d-flex flex-column flex-md-row align-items-start align-items-md-center justify-content-between gap-3">
+<div class="d-flex align-items-start gap-3">
+<div class="nx-box-12 rounded-4 bg-primary text-on-primary d-flex align-items-center justify-content-center flex-shrink-0 shadow-sm">
+<span class="material-symbols-outlined nx-icon-28" style="font-variation-settings: &quot;FILL&quot; 1;">security_update_good</span>
+</div>
+<div>
+<h3 class="nx-font-display nx-title-lg text-on-surface fw-bold">
+                  Đặc quyền Đổi trả 30 ngày &amp; Hỗ trợ kỹ thuật trọn đời máy tại NEXUS TECH
+                </h3>
+<p class="nx-body-sm text-on-surface-variant mt-1 nx-max-w-2xl lh-base">
+                  Mọi sản phẩm mua tại NEXUS TECH đều được lưu trữ lịch sử cấu hình, thông số Serial và hỗ trợ chuyển đổi dữ liệu miễn phí tại hệ thống 48 Flagship Store trên toàn quốc.
+                </p>
+</div>
+</div>
+<div class="flex-shrink-0">
+<button class="px-3 py-2 bg-surface-lowest nx-hover-bg-container border border-outline-variant text-primary rounded-4 nx-label-md fw-bold shadow-xs nx-transition text-nowrap d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-18">policy</span>
+                Tra cứu chính sách bảo hành
+              </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div></main>

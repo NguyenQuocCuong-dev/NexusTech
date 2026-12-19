@@ -1,0 +1,246 @@
+<main class="w-100 bg-surface nx-main-offset"><div class="d-flex flex-column w-100">
+<div class="w-100 container-xl mx-auto px-3 px-md-4 py-4">
+<!-- Breadcrumbs -->
+<nav class="d-flex align-items-center gap-2 nx-label-md text-on-surface-variant mb-4">
+<a data-path="trang-chu" class="nx-hover-primary nx-transition d-flex align-items-center gap-1" href="#">
+<span class="material-symbols-outlined nx-icon-16">home</span>
+<span>Trang chủ</span>
+</a>
+<span class="material-symbols-outlined nx-icon-14 text-outline">chevron_right</span>
+<a data-path="tai-khoan" class="nx-hover-primary nx-transition" href="#">Tài khoản của tôi</a>
+<span class="material-symbols-outlined nx-icon-14 text-outline">chevron_right</span>
+<span class="text-on-surface fw-semibold">Sổ địa chỉ nhận hàng</span>
+</nav>
+<!-- Main Account Grid (2 Columns) -->
+<div class="d-flex flex-column flex-lg-row gap-4 align-items-start">
+<!-- LEFT COLUMN: Account Navigation Sidebar -->
+<aside id="account-sidebar" data-active="so-dia-chi" class="nx-sidebar-lg flex-shrink-0 d-flex flex-column gap-4"></aside>
+<!-- RIGHT COLUMN: Address Book Management -->
+<section class="flex-grow-1 w-100 nx-min-w-0 d-flex flex-column gap-4">
+<!-- Header & Action Row -->
+<div class="bg-surface-lowest rounded-4 p-4 shadow-sm">
+<div class="d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+<div>
+<div class="d-flex align-items-center gap-2">
+<div class="nx-box-9 rounded-3 bg-primary-soft text-primary d-flex align-items-center justify-content-center">
+<span class="material-symbols-outlined nx-icon-22" style="font-variation-settings: &quot;FILL&quot; 1;">pin_drop</span>
+</div>
+<h1 class="nx-font-display nx-headline-md fw-bold text-on-surface">Sổ địa chỉ nhận hàng</h1>
+</div>
+<p class="nx-body-md text-on-surface-variant mt-1">
+                Quản lý các địa điểm nhận hàng, thiết lập địa chỉ mặc định để thanh toán hỏa tốc 2H và theo dõi GPS chính xác.
+              </p>
+</div>
+<button class="d-inline-flex align-items-center justify-content-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-4 nx-label-lg fw-bold nx-transition shadow flex-shrink-0" >
+<span class="material-symbols-outlined nx-icon-20">add_location_alt</span>
+<span>Thêm địa chỉ mới</span>
+</button>
+</div>
+<!-- Quick Stats Bar -->
+<div class="mt-3 pt-3 d-grid nx-cols-1 nx-cols-md-3 gap-3 bg-surface-low rounded-3 p-3">
+<div class="d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-primary nx-icon-20">bookmark</span>
+<div>
+<span class="nx-label-sm text-on-surface-variant d-block">Đã lưu trữ</span>
+<span class="nx-font-display nx-title-md fw-bold text-on-surface">3/5 địa chỉ</span>
+</div>
+</div>
+<div class="d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-secondary nx-icon-20">star</span>
+<div>
+<span class="nx-label-sm text-on-surface-variant d-block">Trạng thái chính</span>
+<span class="nx-font-display nx-title-md fw-bold text-on-surface">1 địa chỉ mặc định</span>
+</div>
+</div>
+<div class="d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-tertiary nx-icon-20">bolt</span>
+<div>
+<span class="nx-label-sm text-on-surface-variant d-block">NEXUS Express 2H</span>
+<span class="nx-font-display nx-title-md fw-bold text-primary">TP.HCM &amp; Hà Nội</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Address List Cards -->
+<div class="d-flex flex-column gap-3">
+<!-- Card 1: Default Address (Office) -->
+<article class="nx-option-card active bg-surface-lowest rounded-4 p-4 shadow-sm position-relative">
+<div class="d-flex flex-column flex-sm-row align-items-sm-start justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3 flex-wrap">
+<span class="nx-font-display nx-title-lg fw-bold text-on-surface">Trần Hoàng Nam</span>
+<span class="nx-body-md text-on-surface-variant fw-medium">0988 123 456</span>
+<!-- Badges -->
+<span class="bg-primary text-on-primary nx-label-sm fw-bold text-uppercase px-2 py-1 rounded-pill shadow-sm d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-14" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+                  MẶC ĐỊNH
+                </span>
+<span class="bg-surface-high text-on-surface nx-label-sm fw-semibold px-2 py-1 rounded-pill d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-14">apartment</span>
+                  Văn phòng / Công ty
+                </span>
+</div>
+<!-- Quick action icon -->
+<div class="d-flex align-items-center gap-1">
+<button class="p-2 text-on-surface-variant nx-hover-primary nx-hover-bg-container rounded-3 nx-transition" title="Chỉnh sửa">
+<span class="material-symbols-outlined nx-icon-20">edit</span>
+</button>
+</div>
+</div>
+<!-- Detailed Address -->
+<div class="mt-3 text-on-surface nx-body-lg fw-medium lh-base">
+              Tầng 18, Toà nhà Bitexco Financial Tower, số 2 Hải Triều, Phường Bến Nghé, Quận 1, TP. Hồ Chí Minh
+            </div>
+<!-- Shipping Note -->
+<div class="mt-3 bg-surface-low rounded-3 p-3 d-flex align-items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary nx-icon-18 flex-shrink-0 mt-1">info</span>
+<p class="nx-body-md lh-sm mb-0">
+<span class="fw-semibold text-on-surface">Ghi chú giao hàng:</span> Giao giờ hành chính (8h30 - 18h00 từ T2-T6), gọi trước khi đến 10 phút, gửi lễ tân toà nhà nếu đang họp.
+              </p>
+</div>
+<!-- Express Delivery Tag & Actions -->
+<div class="mt-3 pt-3 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+<div class="d-inline-flex align-items-center gap-1 text-primary bg-primary-soft px-3 py-1 rounded-pill nx-label-sm fw-bold nx-w-max">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">flash_on</span>
+<span>✓ Đủ điều kiện NEXUS Express 2H (Giao siêu tốc)</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<button class="bg-surface-container text-outline nx-label-md fw-semibold px-3 py-1 rounded-3 nx-cursor-not-allowed" disabled="">
+                  Đã là mặc định
+                </button>
+<button class="bg-surface-low nx-hover-bg-container text-on-surface nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-16">edit</span>
+<span>Chỉnh sửa</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Card 2: Home Address -->
+<article class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition">
+<div class="d-flex flex-column flex-sm-row align-items-sm-start justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3 flex-wrap">
+<span class="nx-font-display nx-title-lg fw-bold text-on-surface">Trần Hoàng Nam</span>
+<span class="nx-body-md text-on-surface-variant fw-medium">0988 123 456</span>
+<span class="bg-surface-high text-on-surface nx-label-sm fw-semibold px-2 py-1 rounded-pill d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-14">home</span>
+                  Nhà riêng
+                </span>
+</div>
+<div class="d-flex align-items-center gap-1">
+<button class="p-2 text-on-surface-variant nx-hover-primary nx-hover-bg-container rounded-3 nx-transition" title="Chỉnh sửa">
+<span class="material-symbols-outlined nx-icon-20">edit</span>
+</button>
+<button class="p-2 text-on-surface-variant nx-hover-danger rounded-3 nx-transition" title="Xóa địa chỉ">
+<span class="material-symbols-outlined nx-icon-20">delete</span>
+</button>
+</div>
+</div>
+<div class="mt-3 text-on-surface nx-body-lg fw-medium lh-base">
+              Căn hộ A-2204, Chung cư Vinhomes Central Park, 208 Nguyễn Hữu Cảnh, Phường 22, Quận Bình Thạnh, TP. Hồ Chí Minh
+            </div>
+<div class="mt-3 bg-surface-low rounded-3 p-3 d-flex align-items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary nx-icon-18 flex-shrink-0 mt-1">info</span>
+<p class="nx-body-md lh-sm mb-0">
+<span class="fw-semibold text-on-surface">Ghi chú giao hàng:</span> Nhận hàng sau 19h00 các ngày trong tuần hoặc cả ngày Thứ 7, Chủ nhật. Để trước cửa hoặc gửi shophouse nếu vắng nhà.
+              </p>
+</div>
+<div class="mt-3 pt-3 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+<div class="d-inline-flex align-items-center gap-1 text-primary bg-primary-soft px-3 py-1 rounded-pill nx-label-sm fw-bold nx-w-max">
+<span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: &quot;FILL&quot; 1;">flash_on</span>
+<span>✓ Đủ điều kiện NEXUS Express 2H (Giao siêu tốc)</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<button class="bg-surface-low text-primary nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition">
+                  Thiết lập làm mặc định
+                </button>
+<button class="bg-surface-low nx-hover-bg-container text-on-surface nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition">
+                  Chỉnh sửa
+                </button>
+<button class="bg-surface-low text-error nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition">
+                  Xóa
+                </button>
+</div>
+</div>
+</article>
+<!-- Card 3: Family Address (Da Nang) -->
+<article class="bg-surface-lowest rounded-4 p-4 shadow-sm nx-hover-lift nx-transition">
+<div class="d-flex flex-column flex-sm-row align-items-sm-start justify-content-between gap-3">
+<div class="d-flex align-items-center gap-3 flex-wrap">
+<span class="nx-font-display nx-title-lg fw-bold text-on-surface">Trần Thị Mai (Mẹ)</span>
+<span class="nx-body-md text-on-surface-variant fw-medium">0912 345 678</span>
+<span class="bg-surface-high text-on-surface nx-label-sm fw-semibold px-2 py-1 rounded-pill d-flex align-items-center gap-1">
+<span class="material-symbols-outlined nx-icon-14" style="font-variation-settings: &quot;FILL&quot; 1;">favorite</span>
+                  Nhà người thân
+                </span>
+</div>
+<div class="d-flex align-items-center gap-1">
+<button class="p-2 text-on-surface-variant nx-hover-primary nx-hover-bg-container rounded-3 nx-transition" title="Chỉnh sửa">
+<span class="material-symbols-outlined nx-icon-20">edit</span>
+</button>
+<button class="p-2 text-on-surface-variant nx-hover-danger rounded-3 nx-transition" title="Xóa địa chỉ">
+<span class="material-symbols-outlined nx-icon-20">delete</span>
+</button>
+</div>
+</div>
+<div class="mt-3 text-on-surface nx-body-lg fw-medium lh-base">
+              Số 45/12 Đường Lê Duẩn, Phường Thuận Phước, Quận Hải Châu, TP. Đà Nẵng
+            </div>
+<div class="mt-3 bg-surface-low rounded-3 p-3 d-flex align-items-start gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-primary nx-icon-18 flex-shrink-0 mt-1">info</span>
+<p class="nx-body-md lh-sm mb-0">
+<span class="fw-semibold text-on-surface">Ghi chú giao hàng:</span> Giao hàng tận tay người nhận, mở kiểm tra hàng đồng kiểm theo chính sách NEXUS VIP Care.
+              </p>
+</div>
+<div class="mt-3 pt-3 d-flex flex-column flex-sm-row align-items-sm-center justify-content-between gap-3">
+<div class="d-inline-flex align-items-center gap-1 text-on-surface-variant bg-surface-container px-3 py-1 rounded-pill nx-label-sm fw-semibold nx-w-max">
+<span class="material-symbols-outlined nx-icon-16">local_shipping</span>
+<span>Vận chuyển tiêu chuẩn toàn quốc (24h - 48h)</span>
+</div>
+<div class="d-flex align-items-center gap-2">
+<button class="bg-surface-low text-primary nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition">
+                  Thiết lập làm mặc định
+                </button>
+<button class="bg-surface-low nx-hover-bg-container text-on-surface nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition">
+                  Chỉnh sửa
+                </button>
+<button class="bg-surface-low text-error nx-label-md fw-bold px-3 py-1 rounded-3 nx-transition">
+                  Xóa
+                </button>
+</div>
+</div>
+</article>
+</div>
+<!-- Smart GPS Geolocation & Map Pin Point Feature Banner -->
+
+<!-- Service Commitment Grid -->
+<div class="bg-surface-low rounded-4 p-4">
+<h4 class="nx-font-display nx-title-md fw-bold text-on-surface mb-3 d-flex align-items-center gap-2">
+<span class="material-symbols-outlined text-secondary">verified_user</span>
+<span>Tiêu chuẩn vận chuyển thiết bị cao cấp NEXUS TECH</span>
+</h4>
+<div class="d-grid nx-cols-1 nx-cols-sm-2 nx-cols-md-4 gap-3">
+<div class="bg-surface-lowest p-3 rounded-3 shadow-sm">
+<span class="material-symbols-outlined text-primary nx-icon-24">package_2</span>
+<h5 class="nx-label-lg fw-bold text-on-surface mt-1">Hộp chống sốc 3 lớp</h5>
+<p class="nx-body-sm text-on-surface-variant mt-1 mb-0">Bọc khí chuyên dụng chịu lực 60kg bảo vệ máy tính bảng và màn hình.</p>
+</div>
+<div class="bg-surface-lowest p-3 rounded-3 shadow-sm">
+<span class="material-symbols-outlined text-tertiary nx-icon-24">water_drop</span>
+<h5 class="nx-label-lg fw-bold text-on-surface mt-1">Chống thấm 100%</h5>
+<p class="nx-body-sm text-on-surface-variant mt-1 mb-0">Túi niêm phong nhiệt bảo đảm an toàn tuyệt đối ngay cả khi mưa bão.</p>
+</div>
+<div class="bg-surface-lowest p-3 rounded-3 shadow-sm">
+<span class="material-symbols-outlined text-secondary nx-icon-24">shield</span>
+<h5 class="nx-label-lg fw-bold text-on-surface mt-1">Bảo hiểm 100 triệu</h5>
+<p class="nx-body-sm text-on-surface-variant mt-1 mb-0">Cam kết đền bù 100% giá trị hoá đơn nếu phát sinh rủi ro cấn móp.</p>
+</div>
+<div class="bg-surface-lowest p-3 rounded-3 shadow-sm">
+<span class="material-symbols-outlined text-primary nx-icon-24">checklist</span>
+<h5 class="nx-label-lg fw-bold text-on-surface mt-1">Đồng kiểm khi nhận</h5>
+<p class="nx-body-sm text-on-surface-variant mt-1 mb-0">Mở hộp kiểm tra seal, số IMEI/Serial và phụ kiện cùng nhân viên giao vận.</p>
+</div>
+</div>
+</div>
+</section>
+</div>
+</div>
+</div></main>

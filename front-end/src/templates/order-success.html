@@ -1,0 +1,364 @@
+<main class="w-100 bg-surface nx-main-offset">
+    <div class="d-flex flex-column w-100">
+      <div class="container-xl mx-auto w-100 px-3 px-md-4 pb-5">
+        <!-- 1. Checkout Stepper (All 4 Steps Completed) -->
+        <section class="mb-4 pt-3">
+          <div class="bg-surface-lowest rounded-4 border border-outline-variant shadow-sm p-3 p-md-4">
+            <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3 gap-md-2">
+              <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                <div class="nx-box-10 rounded-pill bg-primary-fixed text-primary d-flex align-items-center justify-content-center flex-shrink-0 fw-bold">
+                  <span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: 'FILL' 1;">check</span>
+                </div>
+                <div class="nx-min-w-0">
+                  <span class="nx-label-sm text-primary text-uppercase fw-bold d-block">BƯỚC 01</span>
+                  <span class="nx-font-display nx-title-md text-on-surface fw-semibold">Giỏ hàng thiết bị</span>
+                </div>
+              </div>
+              <div class="d-none d-md-block flex-grow-1 nx-h-line bg-primary mx-3 rounded-pill opacity-50"></div>
+              <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                <div class="nx-box-10 rounded-pill bg-primary-fixed text-primary d-flex align-items-center justify-content-center flex-shrink-0 fw-bold">
+                  <span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: 'FILL' 1;">check</span>
+                </div>
+                <div class="nx-min-w-0">
+                  <span class="nx-label-sm text-primary text-uppercase fw-bold d-block">BƯỚC 02</span>
+                  <span class="nx-font-display nx-title-md text-on-surface fw-semibold">Địa chỉ &amp; Giao nhận</span>
+                </div>
+              </div>
+              <div class="d-none d-md-block flex-grow-1 nx-h-line bg-primary mx-3 rounded-pill opacity-50"></div>
+              <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                <div class="nx-box-10 rounded-pill bg-primary-fixed text-primary d-flex align-items-center justify-content-center flex-shrink-0 fw-bold">
+                  <span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: 'FILL' 1;">check</span>
+                </div>
+                <div class="nx-min-w-0">
+                  <span class="nx-label-sm text-primary text-uppercase fw-bold d-block">BƯỚC 03</span>
+                  <span class="nx-font-display nx-title-md text-on-surface fw-semibold">Thanh toán bảo mật</span>
+                </div>
+              </div>
+              <div class="d-none d-md-block flex-grow-1 nx-h-line bg-primary mx-3 rounded-pill opacity-50"></div>
+              <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                <div class="nx-box-10 rounded-pill text-white d-flex align-items-center justify-content-center flex-shrink-0 shadow fw-bold" style="background-color: #10b981;">
+                  <span class="material-symbols-outlined nx-icon-20" style="font-variation-settings: 'FILL' 1;">check</span>
+                </div>
+                <div class="nx-min-w-0">
+                  <span class="nx-label-sm text-uppercase fw-bold d-block" style="color: #059669;">BƯỚC 04</span>
+                  <span class="nx-font-display nx-title-md fw-bold" style="color: #059669;">Xác nhận hoàn tất</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. Hero Confirmation Card -->
+        <section class="mb-4">
+          <div class="position-relative overflow-hidden bg-surface-lowest rounded-4 p-4 p-md-5 shadow-sm border border-surface" style="border-top: 4px solid #10b981 !important;">
+            <div class="position-relative z-1 d-flex flex-column align-items-center text-center nx-max-w-3xl mx-auto">
+              <!-- Success Icon -->
+              <div class="nx-box-16 rounded-pill d-flex align-items-center justify-content-center mb-3 shadow-sm" style="background: rgba(16, 185, 129, 0.14); color: #059669;">
+                <span class="material-symbols-outlined" style="font-size: 40px; font-variation-settings: 'FILL' 1;">check_circle</span>
+              </div>
+              <!-- Title -->
+              <h1 class="nx-font-display nx-headline-lg text-on-surface mb-2">
+                Đặt hàng thành công! Cảm ơn bạn đã mua sắm tại NEXUS TECH
+              </h1>
+              <!-- Order Code & Status Badges -->
+              <div class="d-flex flex-wrap align-items-center justify-content-center gap-2 mt-2 mb-4">
+                <div class="d-flex align-items-center gap-2 bg-surface-low px-3 py-2 rounded-pill border border-surface">
+                  <span class="nx-body-sm text-on-surface-variant">Mã đơn hàng:</span>
+                  <span class="nx-font-display nx-title-md text-primary fw-bold font-monospace" id="order-code-text">#NX-20250418-8892</span>
+                  <button class="d-flex align-items-center gap-1 bg-surface-lowest text-primary px-2 py-1 rounded-pill nx-label-sm border border-primary-soft nx-transition nx-cursor-pointer" id="copy-order-btn" onclick="copyOrderCode()" type="button">
+                    <span class="material-symbols-outlined nx-icon-14">content_copy</span>
+                    <span id="copy-btn-label">Sao chép</span>
+                  </button>
+                </div>
+                <div class="d-flex align-items-center gap-1 px-3 py-2 rounded-pill nx-label-md fw-semibold" style="background: rgba(16, 185, 129, 0.12); color: #047857;">
+                  <span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+                  <span>Đã xác nhận &amp; Đang chuẩn bị hàng</span>
+                </div>
+                <div class="d-flex align-items-center gap-1 bg-primary-fixed text-on-primary-fixed px-3 py-2 rounded-pill nx-label-md fw-semibold">
+                  <span class="material-symbols-outlined nx-icon-16" style="font-variation-settings: 'FILL' 1;">qr_code_2</span>
+                  <span id="success-payment-badge">Đã thanh toán qua VietQR Pro</span>
+                </div>
+              </div>
+              <!-- Email & Delivery Time Info -->
+              <div class="w-100 bg-surface-low rounded-4 p-3 mb-4 d-flex flex-column flex-md-row align-items-center justify-content-center gap-3 text-start">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="material-symbols-outlined text-primary nx-icon-22 flex-shrink-0">mark_email_read</span>
+                  <p class="nx-body-sm text-on-surface-variant mb-0">
+                    Email xác nhận &amp; hóa đơn điện tử đã được gửi tới hộp thư của bạn.
+                  </p>
+                </div>
+                <div class="d-none d-md-block rounded-pill bg-outline-variant flex-shrink-0" style="width: 6px; height: 6px;"></div>
+                <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                  <span class="material-symbols-outlined text-secondary nx-icon-22 flex-shrink-0" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+                  <p class="nx-body-sm text-on-surface mb-0">
+                    Dự kiến giao: <strong class="text-secondary">Trước 16:30 Hôm nay (NEXUS Express 2H)</strong>
+                  </p>
+                </div>
+              </div>
+              <!-- 2 Primary/Secondary CTAs -->
+              <div class="d-flex flex-wrap align-items-center justify-content-center gap-3">
+                <a class="d-inline-flex align-items-center justify-content-center gap-2 bg-primary text-on-primary px-4 py-2 rounded-4 nx-label-lg shadow-sm nx-hover-lift nx-transition" data-path="tra-cuu-don-hang" href="#">
+                  <span class="material-symbols-outlined nx-icon-20">local_shipping</span>
+                  <span>Theo dõi đơn hàng</span>
+                </a>
+                <a class="d-inline-flex align-items-center justify-content-center gap-2 bg-surface-low border border-outline-variant nx-hover-bg-high text-on-surface px-4 py-2 rounded-4 nx-label-lg nx-hover-lift nx-transition" data-path="trang-chu" href="#">
+                  <span class="material-symbols-outlined nx-icon-20 text-primary">storefront</span>
+                  <span>Tiếp tục mua sắm</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. Two-Column Order Details (8 Cols Left / 4 Cols Right) -->
+        <div class="d-grid nx-cols-1 nx-cols-lg-12 gap-4 align-items-start">
+          <!-- Left Column (8 Cols): Ordered Products & Visual Timeline -->
+          <div class="nx-span-lg-8 d-flex flex-column gap-4">
+            <!-- Ordered Products Card -->
+            <section class="bg-surface-lowest rounded-4 p-3 p-md-4 shadow-sm">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="material-symbols-outlined text-primary nx-icon-24">devices</span>
+                  <h2 class="nx-font-display nx-headline-sm text-on-surface mb-0">Chi tiết sản phẩm đã đặt (3)</h2>
+                </div>
+                <span class="nx-label-md text-on-surface-variant bg-surface-low px-3 py-1 rounded-pill fw-medium">Kho TP. Hồ Chí Minh</span>
+              </div>
+              <div class="d-flex flex-column gap-3">
+                <!-- Product 1 -->
+                <div class="bg-surface-low rounded-4 p-3 d-flex flex-column gap-2">
+                  <div class="d-flex flex-column flex-sm-row gap-3 align-items-start align-items-sm-center">
+                    <div class="nx-box-20 rounded-3 bg-surface-lowest p-2 flex-shrink-0 d-flex align-items-center justify-content-center shadow-sm">
+                      <img alt="ASUS ROG Zephyrus G16 2024" class="w-100 h-100 nx-object-contain rounded-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAuC-4exHTXggm2zKrYWnAuM-x1A7GZ0S437hkcNV69NHrzUBCZQsJUPJQHgXclq9om48aR4lprNlcZCj8O_TwlqqV7WOGDBEpp9nGncJNw-4nv6OOTRAHOYH6RVtHuLKf1v65IUB6InQtgBb8ozqrs39ptSovZvHAI24z6fNdQo_bHkrIqCNoQsc_wMhCV6faADXaC2R35mqS_3SRVm9LL0Fv5imQEqPAse1j1lw">
+                    </div>
+                    <div class="flex-grow-1 nx-min-w-0">
+                      <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                        <span class="bg-primary-fixed text-on-primary-fixed px-2 py-1 rounded-2 nx-label-sm text-uppercase">Laptop Gaming</span>
+                        <span class="nx-label-md text-on-surface-variant">SL: 1</span>
+                      </div>
+                      <h3 class="nx-font-display nx-title-md text-on-surface nx-line-clamp-2 mb-1">
+                        Laptop Gaming ASUS ROG Zephyrus G16 (2024) GU605MY – OLED 240Hz
+                      </h3>
+                      <div class="d-flex flex-wrap gap-1 mt-1">
+                        <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">OLED 240Hz</span>
+                        <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">RTX 4090</span>
+                        <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">32GB RAM</span>
+                      </div>
+                    </div>
+                    <div class="text-sm-end flex-shrink-0">
+                      <p class="nx-font-display nx-price-card mb-0">79.990.000₫</p>
+                    </div>
+                  </div>
+                  <!-- Gift Bundle -->
+                  <div class="bg-surface-lowest rounded-3 p-2 px-3 d-flex align-items-center gap-2 mt-1">
+                    <span class="material-symbols-outlined text-secondary nx-icon-20 flex-shrink-0" style="font-variation-settings: 'FILL' 1;">redeem</span>
+                    <p class="nx-body-sm text-on-surface mb-0">
+                      <strong class="text-secondary">Quà tặng kèm:</strong> Balo cao cấp ROG Archer Backpack + Chuột ROG Gladius III Wireless <strong class="text-primary">(Miễn phí 100%)</strong>
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="bg-surface-low rounded-4 p-3 d-flex flex-column flex-sm-row gap-3 align-items-start align-items-sm-center">
+                  <div class="nx-box-20 rounded-3 bg-surface-lowest p-2 flex-shrink-0 d-flex align-items-center justify-content-center shadow-sm">
+                    <img loading="lazy" alt="LG UltraFine 27MD5KL-B 5K" class="w-100 h-100 nx-object-contain rounded-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBB5js5EO0RaP6Fn4Ns37qgTq8eEcZW_jmiobxma0N8KpcnOPoN93aLuRvQs3w43h4h_8rGau61Sd7lPIbg-_pe0Lg2RpDls2M_19qiKt3DpUcOmkVdNEaW9QpJXQpjO0FsIF8wRwvIhcwAE4mVibTj6-esxvdUM4HsrO-1byhIWKuWF5m3iX4in25l83sUz8A4VVTZKH6j9UR1EZ0k9ad5a0JD_zG1AjthkVafgw">
+                  </div>
+                  <div class="flex-grow-1 nx-min-w-0">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                      <span class="bg-primary-soft text-primary px-2 py-1 rounded-2 nx-label-sm text-uppercase">Màn hình đồ họa</span>
+                      <span class="nx-label-md text-on-surface-variant">SL: 1</span>
+                    </div>
+                    <h3 class="nx-font-display nx-title-md text-on-surface nx-line-clamp-2 mb-1">
+                      Màn hình đồ họa LG UltraFine 27MD5KL-B 27 inch 5K IPS Thunderbolt 3
+                    </h3>
+                    <div class="d-flex flex-wrap gap-1 mt-1">
+                      <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">27" 5K IPS</span>
+                      <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">Thunderbolt 3</span>
+                    </div>
+                  </div>
+                  <div class="text-sm-end flex-shrink-0">
+                    <p class="nx-font-display nx-price-card mb-0">24.500.000₫</p>
+                  </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="bg-surface-low rounded-4 p-3 d-flex flex-column flex-sm-row gap-3 align-items-start align-items-sm-center">
+                  <div class="nx-box-20 rounded-3 bg-surface-lowest p-2 flex-shrink-0 d-flex align-items-center justify-content-center shadow-sm">
+                    <img loading="lazy" alt="Keychron Q1 Pro" class="w-100 h-100 nx-object-contain rounded-2" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB76pTIL7xeGn7F0peds1AbD-4yBQ_SfwgaJbQ9vrrd0l5zkAQG-WQxuJ4w0Ya2WgOdMX6rkM2x_F82tLT9yAkQHs-Qq_-dGTxny5RBMpX1xF6XJNjRESt3rtQQ3nMI1AJIRDJ_z5TSzQcZaPaTl0hwaM2cT9dsoXaOfua9A3pauOyMxegcp1U1nSktV8oyOOiwFUJeqjA0oOIWRrNNidaj8Hezd-NAkwzCXOOJDA">
+                  </div>
+                  <div class="flex-grow-1 nx-min-w-0">
+                    <div class="d-flex flex-wrap align-items-center gap-2 mb-1">
+                      <span class="bg-surface-high text-on-surface px-2 py-1 rounded-2 nx-label-sm text-uppercase">Phụ kiện</span>
+                      <span class="nx-label-md text-on-surface-variant">SL: 1</span>
+                    </div>
+                    <h3 class="nx-font-display nx-title-md text-on-surface nx-line-clamp-2 mb-1">
+                      Bàn phím cơ không dây Custom Keychron Q1 Pro QMK/VIA
+                    </h3>
+                    <div class="d-flex flex-wrap gap-1 mt-1">
+                      <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">CNC Aluminum</span>
+                      <span class="bg-surface-lowest text-on-surface-variant px-2 py-1 rounded-2 nx-label-sm">QMK / VIA</span>
+                    </div>
+                  </div>
+                  <div class="text-sm-end flex-shrink-0">
+                    <p class="nx-font-display nx-price-card mb-0">4.890.000₫</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Visual Order Tracking Timeline -->
+            <section class="bg-surface-lowest rounded-4 p-3 p-md-4 shadow-sm">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="material-symbols-outlined text-primary nx-icon-24">timeline</span>
+                  <h2 class="nx-font-display nx-headline-sm text-on-surface mb-0">Tiến trình xử lý đơn hàng</h2>
+                </div>
+                <span class="nx-label-md text-primary fw-semibold">Cập nhật trực tiếp</span>
+              </div>
+              <div class="d-grid nx-cols-1 nx-cols-sm-2 nx-cols-md-4 gap-3">
+                <!-- Milestone 1 -->
+                <div class="bg-surface-low rounded-4 p-3 d-flex flex-column gap-1">
+                  <div class="d-flex align-items-center justify-content-between mb-1">
+                    <div class="nx-box-8 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center">
+                      <span class="material-symbols-outlined nx-icon-18" style="font-variation-settings: 'FILL' 1;">receipt_long</span>
+                    </div>
+                    <span class="nx-label-sm text-primary fw-bold">14:15</span>
+                  </div>
+                  <p class="nx-font-display nx-title-md text-on-surface mb-0">Đã đặt hàng</p>
+                  <p class="nx-body-sm text-on-surface-variant mb-0">Tiếp nhận đơn <span id="milestone-order-code">#NX-20250418-8892</span></p>
+                </div>
+                <!-- Milestone 2 -->
+                <div class="bg-surface-low rounded-4 p-3 d-flex flex-column gap-1">
+                  <div class="d-flex align-items-center justify-content-between mb-1">
+                    <div class="nx-box-8 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center">
+                      <span class="material-symbols-outlined nx-icon-18" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+                    </div>
+                    <span class="nx-label-sm text-primary fw-bold">14:16</span>
+                  </div>
+                  <p class="nx-font-display nx-title-md text-on-surface mb-0">Xác nhận thanh toán</p>
+                  <p class="nx-body-sm text-on-surface-variant mb-0">Giao dịch thành công</p>
+                </div>
+                <!-- Milestone 3 (Current Active) -->
+                <div class="bg-primary-fixed rounded-4 p-3 d-flex flex-column gap-1 border border-primary-soft shadow-sm">
+                  <div class="d-flex align-items-center justify-content-between mb-1">
+                    <div class="nx-box-8 rounded-pill bg-primary text-on-primary d-flex align-items-center justify-content-center">
+                      <span class="material-symbols-outlined nx-icon-18">package_2</span>
+                    </div>
+                    <span class="nx-label-sm text-on-primary-fixed text-uppercase fw-bold">Đang xử lý</span>
+                  </div>
+                  <p class="nx-font-display nx-title-md text-on-primary-fixed mb-0">Đóng gói kho TP.HCM</p>
+                  <p class="nx-body-sm text-on-primary-fixed-variant mb-0">Kiểm tra seal &amp; chống sốc</p>
+                </div>
+                <!-- Milestone 4 (Upcoming) -->
+                <div class="bg-surface-low rounded-4 p-3 d-flex flex-column gap-1 opacity-75">
+                  <div class="d-flex align-items-center justify-content-between mb-1">
+                    <div class="nx-box-8 rounded-pill bg-surface-high text-on-surface-variant d-flex align-items-center justify-content-center">
+                      <span class="material-symbols-outlined nx-icon-18">two_wheeler</span>
+                    </div>
+                    <span class="nx-label-sm text-on-surface-variant">Trước 16:30</span>
+                  </div>
+                  <p class="nx-font-display nx-title-md text-on-surface mb-0">Giao hỏa tốc 2H</p>
+                  <p class="nx-body-sm text-on-surface-variant mb-0">Bàn giao tận tay khách hàng</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Right Column (4 Cols): Delivery Info, Payment Summary, Rewards & Support -->
+          <div class="nx-span-lg-4 d-flex flex-column gap-3">
+            <!-- Delivery & Shipping Info -->
+            <section class="bg-surface-lowest rounded-4 p-3 p-md-4 shadow-sm d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-2">
+                <span class="material-symbols-outlined text-primary nx-icon-22">location_on</span>
+                <h2 class="nx-font-display nx-title-lg text-on-surface mb-0">Thông tin nhận hàng</h2>
+              </div>
+              <div class="bg-surface-low rounded-4 p-3 d-flex flex-column gap-1">
+                <div class="d-flex align-items-center justify-content-between gap-2">
+                  <span class="nx-font-display nx-title-md text-on-surface fw-bold" id="success-recipient-name">Nguyễn Hoàng Nam</span>
+                  <span class="nx-label-md text-primary fw-semibold font-monospace" id="success-recipient-phone">0918 369 888</span>
+                </div>
+                <p class="nx-body-sm text-on-surface-variant lh-base mb-0" id="success-recipient-address">
+                  Căn hộ 18.04, Tháp Aqua 2, Vinhomes Golden River, Số 2 Tôn Đức Thắng, P. Bến Nghé, Quận 1, TP. Hồ Chí Minh
+                </p>
+              </div>
+              <div class="d-flex flex-column gap-2">
+                <div class="d-flex align-items-center justify-content-between bg-surface-low rounded-3 px-3 py-2">
+                  <div class="d-flex align-items-center gap-2">
+                    <span class="material-symbols-outlined text-secondary nx-icon-18">bolt</span>
+                    <span class="nx-body-sm text-on-surface-variant">Vận chuyển</span>
+                  </div>
+                  <span class="nx-label-md text-on-surface fw-semibold">NEXUS Express 2H (Miễn phí)</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-between bg-surface-low rounded-3 px-3 py-2">
+                  <div class="d-flex align-items-center gap-2">
+                    <span class="material-symbols-outlined text-primary nx-icon-18">account_balance_wallet</span>
+                    <span class="nx-body-sm text-on-surface-variant">Thanh toán</span>
+                  </div>
+                  <span class="nx-label-md text-primary fw-semibold" id="success-payment-method">VietQR Pro (Đã thanh toán)</span>
+                </div>
+              </div>
+            </section>
+
+            <!-- Payment Summary -->
+            <section class="bg-surface-lowest rounded-4 p-3 p-md-4 shadow-sm d-flex flex-column gap-3">
+              <div class="d-flex align-items-center gap-2">
+                <span class="material-symbols-outlined text-primary nx-icon-22">payments</span>
+                <h2 class="nx-font-display nx-title-lg text-on-surface mb-0">Tóm tắt thanh toán</h2>
+              </div>
+              <div class="d-flex flex-column gap-2 nx-body-sm">
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="text-on-surface-variant">Tổng giá niêm yết</span>
+                  <span class="text-on-surface fw-medium">117.180.000₫</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="text-on-surface-variant">Giảm giá &amp; Voucher</span>
+                  <span class="text-secondary fw-bold">-9.893.800₫</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="text-on-surface-variant">Phí vận chuyển hỏa tốc</span>
+                  <span class="text-primary fw-bold">Miễn phí</span>
+                </div>
+                <div class="d-flex align-items-center justify-content-between">
+                  <span class="text-on-surface-variant">Thuế GTGT (VAT 10%)</span>
+                  <span class="fw-semibold text-outline" id="success-vat-amount">0₫</span>
+                </div>
+              </div>
+              <div class="bg-surface-low rounded-4 p-3 d-flex align-items-center justify-content-between gap-2">
+                <div>
+                  <p class="nx-font-display nx-title-md text-on-surface fw-bold mb-0">Tổng thanh toán</p>
+                  <p class="nx-label-sm text-outline mb-0" id="success-vat-note">(Chưa bao gồm thuế VAT)</p>
+                </div>
+                <p class="nx-font-display nx-price-hero fw-bolder mb-0" id="success-total-amount" style="color: #ea580c;">107.286.200₫</p>
+              </div>
+            </section>
+
+            <!-- NEXUS Rewards Card -->
+            <section class="nx-hero-navy rounded-4 p-3 shadow-sm d-flex align-items-center gap-3">
+              <div class="nx-box-12 rounded-pill d-flex align-items-center justify-content-center flex-shrink-0" style="background: rgba(56, 189, 248, 0.2); color: #38bdf8;">
+                <span class="material-symbols-outlined nx-icon-24" style="font-variation-settings: 'FILL' 1;">stars</span>
+              </div>
+              <div>
+                <p class="nx-label-sm text-uppercase mb-0" style="color: #7dd3fc;">NEXUS Rewards</p>
+                <p class="nx-font-display nx-title-md text-white fw-bold mb-0">+1.072 điểm NEXUS Rewards</p>
+                <p class="nx-body-sm mb-0" style="color: rgba(226, 232, 240, 0.82);">Đã cộng trực tiếp vào tài khoản của bạn.</p>
+              </div>
+            </section>
+
+            <!-- Quick Support & Invoice PDF -->
+            <section class="bg-surface-lowest rounded-4 p-3 shadow-sm d-flex flex-column gap-2">
+              <button class="w-100 d-flex align-items-center justify-content-center gap-2 bg-surface-low border border-outline-variant nx-hover-bg-high text-on-surface py-2 px-3 rounded-3 nx-label-lg nx-transition nx-cursor-pointer" onclick="downloadInvoice()" type="button">
+                <span class="material-symbols-outlined text-primary nx-icon-20">picture_as_pdf</span>
+                <span id="pdf-btn-text">Tải hóa đơn VAT điện tử (PDF)</span>
+              </button>
+              <div class="d-flex align-items-center justify-content-between bg-surface-low rounded-3 px-3 py-2">
+                <div class="d-flex align-items-center gap-2">
+                  <span class="material-symbols-outlined text-primary nx-icon-18">support_agent</span>
+                  <span class="nx-body-sm text-on-surface-variant">Hỗ trợ nhanh 24/7</span>
+                </div>
+                <span class="nx-font-display nx-title-md text-primary fw-bold">1800 6868</span>
+              </div>
+            </section>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>

@@ -1,0 +1,27 @@
+package NexusTech.controller;
+
+import java.util.Map;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+import NexusTech.common.ApiResponse;
+
+@RestController
+@RequestMapping("/api/v1")
+public class HealthController {
+
+    @GetMapping("/health")
+    public ResponseEntity<ApiResponse<Map<String, String>>> health() {
+        return ResponseEntity.ok(ApiResponse.ok(
+            "NexusTech API is running",
+            Map.of(
+                "service", "NexusTech",
+                "status", "UP",
+                "apiVersion", "v1"
+            )
+        ));
+    }
+}
